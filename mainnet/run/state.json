@@ -1,0 +1,9 @@
+{
+ "done": [
+  "deploy",
+  "register",
+  "update",
+  "fund",
+  "race"
+ ]
+}

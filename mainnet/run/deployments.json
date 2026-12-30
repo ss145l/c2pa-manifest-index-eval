@@ -1,0 +1,26 @@
+{
+ "ManifestIndex": {
+  "address": "0x55691316638f7e761539f9293BFc7301b526Af48",
+  "tx": "0xf84c5db4056f612ce8285daa77e94d848556ffb50259b21de312e259e2f895f1",
+  "block": 26744690,
+  "compiler": "v0.8.28+commit.7893614a",
+  "optimizer_runs": 200,
+  "evm_version": "cancun"
+ },
+ "ManifestIndexLog": {
+  "address": "0x5Fd2d085daaAD79c7553599e04d60E6844174a26",
+  "tx": "0x1abb1e5d8d6017785349a02a6ab753338437a409347b6ca717f85a0c99396dd8",
+  "block": 26744691,
+  "compiler": "v0.8.28+commit.7893614a",
+  "optimizer_runs": 200,
+  "evm_version": "cancun"
+ },
+ "ManifestCommit": {
+  "address": "0x83442B55Eccc6a6d73d438dbd9243EEac36584D1",
+  "tx": "0x589d72f8ba5eb1bee09aa402da8d1c8809a78cca2e120583085f468c2a35d04c",
+  "block": 26744692,
+  "compiler": "v0.8.28+commit.7893614a",
+  "optimizer_runs": 200,
+  "evm_version": "cancun"
+ }
+}

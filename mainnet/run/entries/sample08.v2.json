@@ -1,0 +1,5 @@
+{
+ "body": "{\"key\":\"9eeaa40d19316cef901df770f00d4224091f903ce716002ac631f522eadbab04\",\"manifest_hash\":\"5440c646fde45fb94600b6db3b2db14fd09394e39cf72510793ad9ffd232dc9d\",\"owner\":\"0x8A38Ff9773AD37B9b0d6aCCd29c7A6B8a47Dc732\",\"salt\":\"43fa5ea12ab4188ed3d2e9f688dfaad51eaa98482b8baa583bb65a38844fc815\",\"urls\":[\"https://raw.githubusercontent.com/ss145l/c2pa-manifest-index-eval/main/mainnet/samples/v2/sample08.c2pa\"],\"version\":2}",
+ "signature": "0x5bd26061ada8f9a1ab6b9df941dc1c99a053af2fb7896936ceb935ba827d07123a622f8cc5efc5bda270917bae5f4dae5ad974c96dc5975051fb60b477c5b13c1c",
+ "key": "0x9eeaa40d19316cef901df770f00d4224091f903ce716002ac631f522eadbab04"
+}

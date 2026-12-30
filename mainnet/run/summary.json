@@ -1,0 +1,198 @@
+{
+ "steps": {
+  "deploy": {
+   "txs": 3,
+   "failed": 0,
+   "send_to_block_s": {
+    "n": 3,
+    "min": 5.3,
+    "median": 8.3,
+    "max": 9.4
+   },
+   "send_to_receipt_s": {
+    "n": 3,
+    "min": 7.7,
+    "median": 11.8,
+    "max": 12.9
+   },
+   "block_to_finalized_s": {
+    "n": 3,
+    "min": 794.1,
+    "median": 806.1,
+    "max": 818.1
+   },
+   "fee_eth": 0.000319164
+  },
+  "register": {
+   "txs": 24,
+   "failed": 0,
+   "send_to_block_s": {
+    "n": 24,
+    "min": 7.2,
+    "median": 8.8,
+    "max": 22.1
+   },
+   "send_to_receipt_s": {
+    "n": 24,
+    "min": 9.7,
+    "median": 11.8,
+    "max": 25.3
+   },
+   "block_to_finalized_s": {
+    "n": 24,
+    "min": 817.8,
+    "median": 967.8,
+    "max": 1141.8
+   },
+   "fee_eth": 0.001016714
+  },
+  "update": {
+   "txs": 24,
+   "failed": 0,
+   "send_to_block_s": {
+    "n": 24,
+    "min": 7.2,
+    "median": 8.4,
+    "max": 45.3
+   },
+   "send_to_receipt_s": {
+    "n": 24,
+    "min": 9.7,
+    "median": 11.8,
+    "max": 47.9
+   },
+   "block_to_finalized_s": {
+    "n": 24,
+    "min": 781.1,
+    "median": 967.1,
+    "max": 1141.1
+   },
+   "fee_eth": 0.000357677
+  },
+  "fund": {
+   "txs": 1,
+   "failed": 0,
+   "send_to_block_s": {
+    "n": 1,
+    "min": 10.7,
+    "median": 10.7,
+    "max": 10.7
+   },
+   "send_to_receipt_s": {
+    "n": 1,
+    "min": 13.9,
+    "median": 13.9,
+    "max": 13.9
+   },
+   "block_to_finalized_s": {
+    "n": 1,
+    "min": 1143.8,
+    "median": 1143.8,
+    "max": 1143.8
+   },
+   "fee_eth": 5.866e-06
+  },
+  "race": {
+   "txs": 39,
+   "failed": 16,
+   "send_to_block_s": {
+    "n": 39,
+    "min": 3.2,
+    "median": 8.8,
+    "max": 21.6
+   },
+   "send_to_receipt_s": {
+    "n": 39,
+    "min": 5.6,
+    "median": 11.5,
+    "max": 26.2
+   },
+   "block_to_finalized_s": {
+    "n": 39,
+    "min": 774.3,
+    "median": 998.8,
+    "max": 1142.8
+   },
+   "fee_eth": 0.001486077
+  }
+ },
+ "operations": {
+  "deploy ManifestIndex": {
+   "n": 1,
+   "median": 450065,
+   "min": 450065,
+   "max": 450065
+  },
+  "deploy ManifestIndexLog": {
+   "n": 1,
+   "median": 309571,
+   "min": 309571,
+   "max": 309571
+  },
+  "deploy ManifestCommit": {
+   "n": 1,
+   "median": 215860,
+   "min": 215860,
+   "max": 215860
+  },
+  "register ManifestIndex": {
+   "n": 8,
+   "median": 206098.0,
+   "min": 206086,
+   "max": 206098
+  },
+  "register ManifestIndexLog": {
+   "n": 8,
+   "median": 94848.0,
+   "min": 94836,
+   "max": 94848
+  },
+  "register ManifestCommit": {
+   "n": 8,
+   "median": 57102.0,
+   "min": 57090,
+   "max": 57102
+  },
+  "update ManifestIndex": {
+   "n": 8,
+   "median": 55779.0,
+   "min": 55767,
+   "max": 55779
+  },
+  "update ManifestIndexLog": {
+   "n": 8,
+   "median": 41125.0,
+   "min": 41113,
+   "max": 41125
+  },
+  "update ManifestCommit": {
+   "n": 8,
+   "median": 40002.0,
+   "min": 39990,
+   "max": 40002
+  }
+ },
+ "race": {
+  "commit delay=0.5s": {
+   "trials": 3,
+   "attacker_won": 0,
+   "same_block": 3
+  },
+  "index_high delay=0.5s": {
+   "trials": 6,
+   "attacker_won": 6,
+   "same_block": 6
+  },
+  "index_high delay=3.0s": {
+   "trials": 6,
+   "attacker_won": 5,
+   "same_block": 5
+  },
+  "index_low delay=0.5s": {
+   "trials": 4,
+   "attacker_won": 0,
+   "same_block": 4
+  }
+ },
+ "total_fee_eth": 0.003185498
+}
