@@ -115,10 +115,11 @@ class Net:
         base = self.w3.eth.get_block("latest")["baseFeePerGas"]
         tip = int(tip_gwei * GWEI)
         cap = int(self.cfg["max_fee_gwei"] * GWEI)
-        if base + tip > cap:
+        # the limit applies to the network's base fee; the priority fee (tip) is set by the experiment
+        if base > cap:
             raise RuntimeError(f"base fee {base / GWEI:.3f} gwei is above the limit max_fee_gwei="
                                f"{self.cfg['max_fee_gwei']}; wait and run again")
-        return base, tip, min(cap, 2 * base + tip)
+        return base, tip, 2 * base + tip
 
     def build(self, acct, tx: dict, gas: int, tip_gwei: float, nonce=None) -> tuple:
         base, tip, maxfee = self.fees(tip_gwei)
@@ -359,6 +360,11 @@ def step_race(net: Net, reg, att, cfg):
     for i, (kind, delay) in enumerate(RACES):
         if i in done:
             continue
+        # keep enough in the attacker account for its next transaction even if fees rise
+        if net.w3.eth.get_balance(att.address) < Web3.to_wei(0.0008, "ether"):
+            signed, meta = net.build(reg, {"to": att.address, "value": Web3.to_wei(0.001, "ether")},
+                                     GAS["transfer"], cfg["tip_gwei"])
+            net.record("race", "top up attacker", signed, meta)
         log(f"race {i + 1}/{len(RACES)}: {kind}, attacker sends {delay} s after the victim")
         tag = f"race:{i}:{int(time.time())}"
         v_tip = cfg["tip_gwei"]
