@@ -1,0 +1,67 @@
+{
+ "fork_block": 26713753,
+ "fork_block_timestamp": 1798278743,
+ "fork_url": "https://rpc.flashbots.net",
+ "chain_id_fork": 1,
+ "chain_id_local": 31337,
+ "anvil": "anvil Version: 1.5.1-stable",
+ "all_ok": true,
+ "max_abs_diff": 0,
+ "ops": {
+  "ManifestCommit / deploy": {
+   "n": 1,
+   "local_median": 215860,
+   "fork_median": 215860
+  },
+  "ManifestCommit / register (commit + body event)": {
+   "n": 32,
+   "local_median": 56790.0,
+   "fork_median": 56790.0
+  },
+  "ManifestCommit / update (commit + body event)": {
+   "n": 32,
+   "local_median": 39195.0,
+   "fork_median": 39195.0
+  },
+  "ManifestIndex / deploy": {
+   "n": 1,
+   "local_median": 450065,
+   "fork_median": 450065
+  },
+  "ManifestIndex / register": {
+   "n": 3,
+   "local_median": 183235,
+   "fork_median": 183235
+  },
+  "ManifestIndex / update (1st)": {
+   "n": 3,
+   "local_median": 58320,
+   "fork_median": 58320
+  },
+  "ManifestIndex / update (2nd)": {
+   "n": 3,
+   "local_median": 53324,
+   "fork_median": 53324
+  },
+  "ManifestIndexLog / deploy": {
+   "n": 1,
+   "local_median": 309571,
+   "fork_median": 309571
+  },
+  "ManifestIndexLog / register": {
+   "n": 3,
+   "local_median": 94161,
+   "fork_median": 94161
+  },
+  "ManifestIndexLog / update (1st)": {
+   "n": 3,
+   "local_median": 40354,
+   "fork_median": 40354
+  },
+  "ManifestIndexLog / update (2nd)": {
+   "n": 3,
+   "local_median": 40438,
+   "fork_median": 40438
+  }
+ }
+}

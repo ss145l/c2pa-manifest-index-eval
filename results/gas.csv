@@ -1,0 +1,21 @@
+contract,operation,case,urls_bytes,gas_used
+ManifestIndex,deploy,-,0,450065
+ManifestIndex,register,1 URL (81 B) -> 1 URL (73 B),81,183235
+ManifestIndex,update (1st),1 URL (81 B) -> 1 URL (73 B),73,58320
+ManifestIndex,update (2nd),1 URL (81 B) -> 1 URL (73 B),81,58416
+ManifestIndex,register,1 URL (81 B) -> 2 URLs (155 B),81,183247
+ManifestIndex,update (1st),1 URL (81 B) -> 2 URLs (155 B),155,98866
+ManifestIndex,update (2nd),1 URL (81 B) -> 2 URLs (155 B),81,53324
+ManifestIndex,register,short (23 B) -> short (23 B),23,115204
+ManifestIndex,update (1st),short (23 B) -> short (23 B),23,41546
+ManifestIndex,update (2nd),short (23 B) -> short (23 B),23,41546
+ManifestIndexLog,deploy,-,0,309571
+ManifestIndexLog,register,1 URL (81 B) -> 1 URL (73 B),81,94173
+ManifestIndexLog,update (1st),1 URL (81 B) -> 1 URL (73 B),73,40354
+ManifestIndexLog,update (2nd),1 URL (81 B) -> 1 URL (73 B),81,40450
+ManifestIndexLog,register,1 URL (81 B) -> 2 URLs (155 B),81,94161
+ManifestIndexLog,update (1st),1 URL (81 B) -> 2 URLs (155 B),155,42124
+ManifestIndexLog,update (2nd),1 URL (81 B) -> 2 URLs (155 B),81,40438
+ManifestIndexLog,register,short (23 B) -> short (23 B),23,92679
+ManifestIndexLog,update (1st),short (23 B) -> short (23 B),23,38956
+ManifestIndexLog,update (2nd),short (23 B) -> short (23 B),23,38956

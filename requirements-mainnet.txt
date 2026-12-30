@@ -1,0 +1,6 @@
+web3>=7
+rlp
+trie
+eth-utils
+pandas
+numpy

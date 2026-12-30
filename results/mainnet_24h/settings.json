@@ -1,0 +1,19 @@
+{
+ "start_utc": "2026-12-27T13:37:57Z",
+ "duration_s": 86400.0,
+ "poll_s": 12.0,
+ "proof_every_s": 600.0,
+ "endpoints": {
+  "publicnode": "https://ethereum-rpc.publicnode.com",
+  "llamarpc": "https://eth.llamarpc.com",
+  "drpc": "https://eth.drpc.org",
+  "1rpc": "https://1rpc.io/eth",
+  "flashbots": "https://rpc.flashbots.net",
+  "tenderly": "https://mainnet.gateway.tenderly.co"
+ },
+ "targets": {
+  "deposit": "0x00000000219ab540356cBB839Cbe05303d7705Fa",
+  "weth": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+  "usdc": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+ }
+}

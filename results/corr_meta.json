@@ -1,0 +1,15 @@
+{
+ "f": 0.125,
+ "reps": 50,
+ "bootstrap": 2000,
+ "n_images": 2257,
+ "n_registered": 387,
+ "videos": {
+  "david": 19,
+  "dudek": 28,
+  "faceocc2": 20,
+  "vtest": 20
+ },
+ "max_abs_diff_mis": 0.005854421593677037,
+ "max_abs_diff_rec": 0.007528735632183925
+}

@@ -1,0 +1,15 @@
+# 論文の実験で用いた版（Python 3.13）
+web3==8.0.0
+eth-account==0.14.0
+eth-utils==6.0.0
+eth-hash[pycryptodome]==0.8.0
+rlp==5.0.0
+trie==4.0.0
+cryptography==50.0.1
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2
+c2pa-python==0.39.1
+pdqhash==0.2.10
+opencv-python-headless==5.0.0.93
+invisible-watermark==0.2.0

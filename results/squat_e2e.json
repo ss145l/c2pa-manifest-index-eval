@@ -1,0 +1,30 @@
+{
+ "victims": 20,
+ "attacker_registered": 20,
+ "victim_register_reverted": 20,
+ "b": {
+  "exact": {
+   "accepted": 11,
+   "not_found": 9
+  },
+  "nn31": {
+   "accepted": 20
+  },
+  "nn48": {
+   "accepted": 20
+  },
+  "pdq_dist_median": 0.0
+ },
+ "c": {
+  "exact": {
+   "not_found": 20
+  },
+  "nn31": {
+   "accepted": 20
+  },
+  "nn48": {
+   "accepted": 20
+  },
+  "pdq_dist_median": 14.0
+ }
+}

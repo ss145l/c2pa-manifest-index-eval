@@ -1,0 +1,145 @@
+== model fit (old storage lost, E1) ==
+          max_abs    rmse  cells
+method                         
+ETHfull   0.0175  0.0021    540
+ETHlc     0.0340  0.0066    540
+ETHrpc    0.0285  0.0068    540
+HTTP      0.0245  0.0069    270
+
+== recovery at t=24h, k=3, old storage lost ==
+ method  ETHfull-finalized  ETHfull-latest  ...  ETHrpc-latest  HTTP-T1h
+p                                          ...                         
+0.0                   1.0             1.0  ...          1.000     1.000
+0.1                   1.0             1.0  ...          0.998     1.000
+0.3                   1.0             1.0  ...          0.970     0.968
+0.5                   1.0             1.0  ...          0.884     0.871
+0.7                   1.0             1.0  ...          0.652     0.662
+0.9                   1.0             1.0  ...          0.280     0.257
+
+[6 rows x 7 columns]
+
+== recovery vs t (p=.5, k=3, lost) ==
+ method  ETHfull-finalized  ETHfull-latest  ...  ETHrpc-latest  HTTP-T1h
+t                                          ...                         
+60                  0.000             1.0  ...          0.872     0.272
+300                 0.000             1.0  ...          0.874     0.877
+900                 0.374             1.0  ...          0.876     0.864
+1800                1.000             1.0  ...          0.882     0.874
+3600                1.000             1.0  ...          0.872     0.868
+7200                1.000             1.0  ...          0.867     0.883
+21600               1.000             1.0  ...          0.866     0.864
+86400               1.000             1.0  ...          0.884     0.871
+172800              1.000             1.0  ...          0.877     0.874
+
+[9 rows x 7 columns]
+
+== old storage alive: recovery (k=3) ==
+ t                 300                                      86400                                   
+p                   0.0    0.1    0.3    0.5    0.7    0.9   0.0    0.1    0.3    0.5    0.7    0.9
+method                                                                                             
+ETHfull-finalized   1.0  1.000  1.000  1.000  1.000  1.000   1.0  1.000  1.000  1.000  1.000  1.000
+ETHfull-latest      1.0  1.000  1.000  1.000  1.000  1.000   1.0  1.000  1.000  1.000  1.000  1.000
+ETHlc-finalized     1.0  1.000  1.000  1.000  1.000  1.000   1.0  0.998  0.976  0.881  0.664  0.268
+ETHlc-latest        1.0  0.998  0.972  0.878  0.666  0.262   1.0  1.000  0.980  0.872  0.631  0.282
+ETHrpc-finalized    1.0  1.000  1.000  1.000  1.000  1.000   1.0  1.000  1.000  1.000  1.000  1.000
+ETHrpc-latest       1.0  1.000  1.000  1.000  1.000  1.000   1.0  1.000  1.000  1.000  1.000  1.000
+HTTP-T1h            1.0  1.000  1.000  1.000  1.000  1.000   1.0  0.999  0.970  0.872  0.644  0.270
+min recovery with old storage alive, per method:
+ method
+ETHfull-finalized    1.000
+ETHfull-latest       1.000
+ETHlc-finalized      0.096
+ETHlc-latest         0.098
+ETHrpc-finalized     1.000
+ETHrpc-latest        1.000
+HTTP-T1h             0.095
+Name: recovered, dtype: float64
+
+== E2 recovery (p=.5, k=1) ==
+ method ETHlc-finalized        ETHlc-latest        ETHrpc-latest        HTTP-T15m        HTTP-T1h        HTTP-T24h       
+policy        adaptive  fixed     adaptive  fixed      adaptive  fixed  adaptive  fixed adaptive  fixed  adaptive  fixed
+t                                                                                                                       
+60                0.00  0.000          1.0  0.510         0.491  0.490      0.10  0.092    0.090  0.088     0.113  0.100
+300               0.00  0.000          1.0  0.482         0.502  0.488      0.48  0.512    0.498  0.494     0.507  0.517
+900               0.38  0.172          1.0  0.499         0.497  0.496      1.00  0.500    0.482  0.502     0.486  0.509
+1800              1.00  0.512          1.0  0.482         0.470  0.493      1.00  0.505    0.502  0.501     0.478  0.502
+3600              1.00  0.492          1.0  0.511         0.510  0.509      1.00  0.496    1.000  0.510     0.492  0.496
+7200              1.00  0.508          1.0  0.484         0.498  0.509      1.00  0.494    1.000  0.501     0.489  0.504
+21600             1.00  0.514          1.0  0.498         0.496  0.497      1.00  0.503    1.000  0.518     0.513  0.504
+86400             1.00  0.501          1.0  0.508         0.484  0.509      1.00  0.489    1.000  0.493     1.000  0.478
+172800            1.00  0.512          1.0  0.535         0.504  0.490      1.00  0.496    1.000  0.517     1.000  0.502
+
+mean queries, adaptive, k=1:
+ p                 0.3   0.5   0.7   0.9
+method                                 
+ETHlc-finalized  1.30  1.73  2.64  6.04
+ETHlc-latest     1.42  2.02  3.35  8.16
+ETHrpc-latest    1.00  1.00  1.00  1.00
+HTTP-T15m        1.33  1.78  2.82  6.61
+HTTP-T1h         1.24  1.55  2.31  5.00
+HTTP-T24h        1.09  1.23  1.52  2.59
+
+== E3a misrecovery (max over t), old storage lost ==
+ m                  0.1                 0.3                 0.5              
+k                    1      3      5     1      3     5      1      3      5
+method                                                                      
+ETHlc-finalized  0.000  0.000  0.000  0.00  0.000  0.00  0.000  0.000  0.000
+ETHlc-latest     0.000  0.000  0.000  0.00  0.000  0.00  0.000  0.000  0.000
+ETHrpc-latest    0.106  0.282  0.413  0.31  0.656  0.84  0.502  0.892  0.974
+HTTP-T15m        0.000  0.000  0.000  0.00  0.000  0.00  0.000  0.000  0.000
+HTTP-T1h         0.000  0.000  0.000  0.00  0.000  0.00  0.000  0.000  0.000
+                misrecovered               recovered              
+t                      300    3600   86400     300    3600   86400
+method                                                            
+ETHlc-finalized        0.000  0.000  0.000     0.000  0.976  0.977
+ETHlc-latest           0.000  0.000  0.000     0.970  0.973  0.967
+ETHrpc-latest          0.648  0.642  0.656     0.352  0.358  0.344
+HTTP-T15m              0.000  0.000  0.000     0.974  0.972  0.976
+HTTP-T1h               0.000  0.000  0.000     0.974  0.972  0.976
+
+== E3b operator equivocation (mean over k, t) ==
+                                misrecovered      recovered       
+storage                               alive lost     alive   lost
+attack         method                                            
+equiv_redirect ETHlc-finalized          0.0  0.0       1.0  0.667
+               ETHlc-latest             0.0  0.0       1.0  1.000
+               HTTP-T15m                1.0  1.0       0.0  0.000
+               HTTP-T1h                 1.0  1.0       0.0  0.000
+equiv_withhold ETHlc-finalized          0.0  0.0       1.0  0.667
+               ETHlc-latest             0.0  0.0       1.0  1.000
+               HTTP-T15m                0.0  0.0       1.0  0.000
+               HTTP-T1h                 0.0  0.0       1.0  0.000
+
+== E3c hijacked old storage, misrecovery (t=5min, k=3) ==
+ p                           0.0    0.5    0.9
+method          hash_check                   
+ETHlc-finalized False       1.0  1.000  1.000
+                True        0.0  0.000  0.000
+ETHlc-latest    False       0.0  0.000  0.000
+                True        0.0  0.000  0.000
+ETHrpc-latest   False       0.0  0.140  0.738
+                True        0.0  0.000  0.000
+HTTP-T1h        False       0.0  0.134  0.738
+                True        0.0  0.000  0.000
+
+== E4 operator outage: does a strict client still accept the index? ==
+ outage_s  0       600     1800    7200    43200   172800
+T                                                       
+900          1.0     1.0     0.0     0.0     0.0     0.0
+3600         1.0     1.0     1.0     0.0     0.0     0.0
+86400        1.0     1.0     1.0     1.0     1.0     0.0
+
+== reflection time after publication/inclusion: (median s, 95th pct s) ==
+  HTTP delta=60s k=1                                 30      57
+  HTTP delta=60s k=3                                 12      38
+  HTTP delta=60s k=5                                  8      27
+  HTTP delta=300s k=1                               151     285
+  HTTP delta=300s k=3                                62     190
+  HTTP delta=300s k=5                                39     135
+  HTTP delta=900s k=1                               450     855
+  HTTP delta=900s k=3                               185     568
+  HTTP delta=900s k=5                               117     406
+  ETH finalized (measured, 32 slot positions)       954    1121
+  ETH latest                                          0       0
+
+LC proof 7932 B, verify 4.38 ms | HTTP snapshot 6987 B for 32 entries (218 B/entry), verify 0.19 ms

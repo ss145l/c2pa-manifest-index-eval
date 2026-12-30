@@ -1,0 +1,313 @@
+{
+ "model_fit": {
+  "ETHfull": {
+   "max_abs": 0.0175,
+   "rmse": 0.0021,
+   "cells": 540
+  },
+  "ETHlc": {
+   "max_abs": 0.034,
+   "rmse": 0.0066,
+   "cells": 540
+  },
+  "ETHrpc": {
+   "max_abs": 0.0285,
+   "rmse": 0.0068,
+   "cells": 540
+  },
+  "HTTP": {
+   "max_abs": 0.0245,
+   "rmse": 0.0069,
+   "cells": 270
+  }
+ },
+ "reflection": [
+  {
+   "delta": 60,
+   "k": 1,
+   "median": 30.1,
+   "median_theory": 30.0,
+   "p95": 57.0,
+   "p95_theory": 57.0
+  },
+  {
+   "delta": 60,
+   "k": 3,
+   "median": 12.3,
+   "median_theory": 12.4,
+   "p95": 37.8,
+   "p95_theory": 37.9
+  },
+  {
+   "delta": 60,
+   "k": 5,
+   "median": 7.8,
+   "median_theory": 7.8,
+   "p95": 27.0,
+   "p95_theory": 27.0
+  },
+  {
+   "delta": 300,
+   "k": 1,
+   "median": 150.5,
+   "median_theory": 150.0,
+   "p95": 284.9,
+   "p95_theory": 285.0
+  },
+  {
+   "delta": 300,
+   "k": 3,
+   "median": 61.9,
+   "median_theory": 61.9,
+   "p95": 189.7,
+   "p95_theory": 189.5
+  },
+  {
+   "delta": 300,
+   "k": 5,
+   "median": 38.7,
+   "median_theory": 38.8,
+   "p95": 135.1,
+   "p95_theory": 135.2
+  },
+  {
+   "delta": 900,
+   "k": 1,
+   "median": 449.6,
+   "median_theory": 450.0,
+   "p95": 855.0,
+   "p95_theory": 855.0
+  },
+  {
+   "delta": 900,
+   "k": 3,
+   "median": 185.1,
+   "median_theory": 185.7,
+   "p95": 568.3,
+   "p95_theory": 568.4
+  },
+  {
+   "delta": 900,
+   "k": 5,
+   "median": 116.9,
+   "median_theory": 116.5,
+   "p95": 405.6,
+   "p95_theory": 405.6
+  }
+ ],
+ "crossover": [
+  {
+   "p": 0.1,
+   "k": 1,
+   "measured_min": 18.5,
+   "predicted_min": 18.5
+  },
+  {
+   "p": 0.1,
+   "k": 3,
+   "measured_min": 19.0,
+   "predicted_min": 19.0
+  },
+  {
+   "p": 0.1,
+   "k": 5,
+   "measured_min": null,
+   "predicted_min": null
+  },
+  {
+   "p": 0.3,
+   "k": 1,
+   "measured_min": 17.5,
+   "predicted_min": 17.5
+  },
+  {
+   "p": 0.3,
+   "k": 3,
+   "measured_min": 19.0,
+   "predicted_min": 19.0
+  },
+  {
+   "p": 0.3,
+   "k": 5,
+   "measured_min": 19.0,
+   "predicted_min": 19.0
+  },
+  {
+   "p": 0.5,
+   "k": 1,
+   "measured_min": 16.0,
+   "predicted_min": 16.0
+  },
+  {
+   "p": 0.5,
+   "k": 3,
+   "measured_min": 18.5,
+   "predicted_min": 18.5
+  },
+  {
+   "p": 0.5,
+   "k": 5,
+   "measured_min": 19.0,
+   "predicted_min": 19.0
+  },
+  {
+   "p": 0.7,
+   "k": 1,
+   "measured_min": 15.0,
+   "predicted_min": 15.0
+  },
+  {
+   "p": 0.7,
+   "k": 3,
+   "measured_min": 17.0,
+   "predicted_min": 17.0
+  },
+  {
+   "p": 0.7,
+   "k": 5,
+   "measured_min": 18.0,
+   "predicted_min": 18.0
+  },
+  {
+   "p": 0.9,
+   "k": 1,
+   "measured_min": 13.5,
+   "predicted_min": 13.5
+  },
+  {
+   "p": 0.9,
+   "k": 3,
+   "measured_min": 14.5,
+   "predicted_min": 14.5
+  },
+  {
+   "p": 0.9,
+   "k": 5,
+   "measured_min": 15.5,
+   "predicted_min": 15.5
+  }
+ ],
+ "crossover_agree": 15,
+ "finality_min": {
+  "min": 12.8,
+  "median": 15.9,
+  "max": 19.0,
+  "n": 32
+ },
+ "outage": [
+  {
+   "T": 900,
+   "outage_s": 0,
+   "ok": true,
+   "predicted_ok": true
+  },
+  {
+   "T": 900,
+   "outage_s": 600,
+   "ok": true,
+   "predicted_ok": true
+  },
+  {
+   "T": 900,
+   "outage_s": 1800,
+   "ok": false,
+   "predicted_ok": false
+  },
+  {
+   "T": 900,
+   "outage_s": 7200,
+   "ok": false,
+   "predicted_ok": false
+  },
+  {
+   "T": 900,
+   "outage_s": 43200,
+   "ok": false,
+   "predicted_ok": false
+  },
+  {
+   "T": 900,
+   "outage_s": 172800,
+   "ok": false,
+   "predicted_ok": false
+  },
+  {
+   "T": 3600,
+   "outage_s": 0,
+   "ok": true,
+   "predicted_ok": true
+  },
+  {
+   "T": 3600,
+   "outage_s": 600,
+   "ok": true,
+   "predicted_ok": true
+  },
+  {
+   "T": 3600,
+   "outage_s": 1800,
+   "ok": true,
+   "predicted_ok": true
+  },
+  {
+   "T": 3600,
+   "outage_s": 7200,
+   "ok": false,
+   "predicted_ok": false
+  },
+  {
+   "T": 3600,
+   "outage_s": 43200,
+   "ok": false,
+   "predicted_ok": false
+  },
+  {
+   "T": 3600,
+   "outage_s": 172800,
+   "ok": false,
+   "predicted_ok": false
+  },
+  {
+   "T": 86400,
+   "outage_s": 0,
+   "ok": true,
+   "predicted_ok": true
+  },
+  {
+   "T": 86400,
+   "outage_s": 600,
+   "ok": true,
+   "predicted_ok": true
+  },
+  {
+   "T": 86400,
+   "outage_s": 1800,
+   "ok": true,
+   "predicted_ok": true
+  },
+  {
+   "T": 86400,
+   "outage_s": 7200,
+   "ok": true,
+   "predicted_ok": true
+  },
+  {
+   "T": 86400,
+   "outage_s": 43200,
+   "ok": true,
+   "predicted_ok": true
+  },
+  {
+   "T": 86400,
+   "outage_s": 172800,
+   "ok": false,
+   "predicted_ok": false
+  }
+ ],
+ "outage_agree": 18,
+ "corr_closed_form_vs_sim": {
+  "max_abs_diff_mis": 0.005854421593677037,
+  "max_abs_diff_rec": 0.007528735632183925,
+  "reps": 50
+ }
+}

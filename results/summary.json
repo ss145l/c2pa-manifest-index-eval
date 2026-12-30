@@ -1,0 +1,1779 @@
+{
+ "model_fit": {
+  "ETHfull": {
+   "max_abs": 0.0175,
+   "rmse": 0.0021,
+   "cells": 540
+  },
+  "ETHlc": {
+   "max_abs": 0.034,
+   "rmse": 0.0066,
+   "cells": 540
+  },
+  "ETHrpc": {
+   "max_abs": 0.0285,
+   "rmse": 0.0068,
+   "cells": 540
+  },
+  "HTTP": {
+   "max_abs": 0.0245,
+   "rmse": 0.0069,
+   "cells": 270
+  }
+ },
+ "h22_t24h_k3": {
+  "ETHfull-finalized": {
+   "0.0": 1.0,
+   "0.1": 1.0,
+   "0.3": 1.0,
+   "0.5": 1.0,
+   "0.7": 1.0,
+   "0.9": 1.0
+  },
+  "ETHfull-latest": {
+   "0.0": 1.0,
+   "0.1": 1.0,
+   "0.3": 1.0,
+   "0.5": 1.0,
+   "0.7": 1.0,
+   "0.9": 1.0
+  },
+  "ETHlc-finalized": {
+   "0.0": 1.0,
+   "0.1": 0.998,
+   "0.3": 0.975,
+   "0.5": 0.878,
+   "0.7": 0.652,
+   "0.9": 0.276
+  },
+  "ETHlc-latest": {
+   "0.0": 1.0,
+   "0.1": 1.0,
+   "0.3": 0.97,
+   "0.5": 0.885,
+   "0.7": 0.663,
+   "0.9": 0.274
+  },
+  "ETHrpc-finalized": {
+   "0.0": 1.0,
+   "0.1": 1.0,
+   "0.3": 0.97,
+   "0.5": 0.868,
+   "0.7": 0.672,
+   "0.9": 0.274
+  },
+  "ETHrpc-latest": {
+   "0.0": 1.0,
+   "0.1": 0.998,
+   "0.3": 0.97,
+   "0.5": 0.884,
+   "0.7": 0.652,
+   "0.9": 0.28
+  },
+  "HTTP-T1h": {
+   "0.0": 1.0,
+   "0.1": 1.0,
+   "0.3": 0.968,
+   "0.5": 0.871,
+   "0.7": 0.662,
+   "0.9": 0.257
+  }
+ },
+ "chart_t": [
+  {
+   "t": 60,
+   "ETHfull-finalized": 0.0,
+   "ETHfull-latest": 1.0,
+   "ETHlc-finalized": 0.0,
+   "ETHlc-latest": 0.874,
+   "ETHrpc-finalized": 0.0,
+   "ETHrpc-latest": 0.8725,
+   "HTTP-T1h": 0.2725
+  },
+  {
+   "t": 300,
+   "ETHfull-finalized": 0.0,
+   "ETHfull-latest": 1.0,
+   "ETHlc-finalized": 0.0,
+   "ETHlc-latest": 0.8795,
+   "ETHrpc-finalized": 0.0,
+   "ETHrpc-latest": 0.874,
+   "HTTP-T1h": 0.877
+  },
+  {
+   "t": 900,
+   "ETHfull-finalized": 0.3745,
+   "ETHfull-latest": 1.0,
+   "ETHlc-finalized": 0.3285,
+   "ETHlc-latest": 0.8775,
+   "ETHrpc-finalized": 0.3285,
+   "ETHrpc-latest": 0.876,
+   "HTTP-T1h": 0.8635
+  },
+  {
+   "t": 1800,
+   "ETHfull-finalized": 1.0,
+   "ETHfull-latest": 1.0,
+   "ETHlc-finalized": 0.8755,
+   "ETHlc-latest": 0.8805,
+   "ETHrpc-finalized": 0.874,
+   "ETHrpc-latest": 0.8815,
+   "HTTP-T1h": 0.8745
+  },
+  {
+   "t": 3600,
+   "ETHfull-finalized": 1.0,
+   "ETHfull-latest": 1.0,
+   "ETHlc-finalized": 0.8775,
+   "ETHlc-latest": 0.8695,
+   "ETHrpc-finalized": 0.891,
+   "ETHrpc-latest": 0.872,
+   "HTTP-T1h": 0.868
+  },
+  {
+   "t": 7200,
+   "ETHfull-finalized": 1.0,
+   "ETHfull-latest": 1.0,
+   "ETHlc-finalized": 0.88,
+   "ETHlc-latest": 0.8805,
+   "ETHrpc-finalized": 0.8695,
+   "ETHrpc-latest": 0.867,
+   "HTTP-T1h": 0.883
+  },
+  {
+   "t": 21600,
+   "ETHfull-finalized": 1.0,
+   "ETHfull-latest": 1.0,
+   "ETHlc-finalized": 0.8815,
+   "ETHlc-latest": 0.8705,
+   "ETHrpc-finalized": 0.8855,
+   "ETHrpc-latest": 0.8665,
+   "HTTP-T1h": 0.8635
+  },
+  {
+   "t": 86400,
+   "ETHfull-finalized": 1.0,
+   "ETHfull-latest": 1.0,
+   "ETHlc-finalized": 0.8775,
+   "ETHlc-latest": 0.885,
+   "ETHrpc-finalized": 0.8675,
+   "ETHrpc-latest": 0.8835,
+   "HTTP-T1h": 0.871
+  },
+  {
+   "t": 172800,
+   "ETHfull-finalized": 1.0,
+   "ETHfull-latest": 1.0,
+   "ETHlc-finalized": 0.8825,
+   "ETHlc-latest": 0.8735,
+   "ETHrpc-finalized": 0.883,
+   "ETHrpc-latest": 0.877,
+   "HTTP-T1h": 0.8735
+  }
+ ],
+ "chart_p": [
+  {
+   "method": "HTTP-T1h",
+   "p": 0.0,
+   "k": 1,
+   "recovered": 1.0,
+   "model": 1.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.0,
+   "k": 3,
+   "recovered": 1.0,
+   "model": 1.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.0,
+   "k": 8,
+   "recovered": 1.0,
+   "model": 1.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.1,
+   "k": 1,
+   "recovered": 0.9075,
+   "model": 0.9
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.1,
+   "k": 3,
+   "recovered": 0.9995,
+   "model": 0.999
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.1,
+   "k": 8,
+   "recovered": 1.0,
+   "model": 1.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.3,
+   "k": 1,
+   "recovered": 0.7065,
+   "model": 0.7
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.3,
+   "k": 3,
+   "recovered": 0.968,
+   "model": 0.973
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.3,
+   "k": 8,
+   "recovered": 1.0,
+   "model": 0.9999
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.5,
+   "k": 1,
+   "recovered": 0.484,
+   "model": 0.5
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.5,
+   "k": 3,
+   "recovered": 0.871,
+   "model": 0.875
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.5,
+   "k": 8,
+   "recovered": 0.997,
+   "model": 0.9961
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.7,
+   "k": 1,
+   "recovered": 0.302,
+   "model": 0.3
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.7,
+   "k": 3,
+   "recovered": 0.6615,
+   "model": 0.657
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.7,
+   "k": 8,
+   "recovered": 0.9305,
+   "model": 0.9424
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.9,
+   "k": 1,
+   "recovered": 0.089,
+   "model": 0.1
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.9,
+   "k": 3,
+   "recovered": 0.257,
+   "model": 0.271
+  },
+  {
+   "method": "HTTP-T1h",
+   "p": 0.9,
+   "k": 8,
+   "recovered": 0.587,
+   "model": 0.5695
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.0,
+   "k": 1,
+   "recovered": 1.0,
+   "model": 1.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.0,
+   "k": 3,
+   "recovered": 1.0,
+   "model": 1.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.0,
+   "k": 8,
+   "recovered": 1.0,
+   "model": 1.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.1,
+   "k": 1,
+   "recovered": 0.898,
+   "model": 0.9
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.1,
+   "k": 3,
+   "recovered": 0.9985,
+   "model": 0.999
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.1,
+   "k": 8,
+   "recovered": 1.0,
+   "model": 1.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.3,
+   "k": 1,
+   "recovered": 0.694,
+   "model": 0.7
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.3,
+   "k": 3,
+   "recovered": 0.975,
+   "model": 0.973
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.3,
+   "k": 8,
+   "recovered": 1.0,
+   "model": 0.9999
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.5,
+   "k": 1,
+   "recovered": 0.4955,
+   "model": 0.5
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.5,
+   "k": 3,
+   "recovered": 0.8775,
+   "model": 0.875
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.5,
+   "k": 8,
+   "recovered": 0.997,
+   "model": 0.9961
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.7,
+   "k": 1,
+   "recovered": 0.2935,
+   "model": 0.3
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.7,
+   "k": 3,
+   "recovered": 0.6525,
+   "model": 0.657
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.7,
+   "k": 8,
+   "recovered": 0.941,
+   "model": 0.9424
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.9,
+   "k": 1,
+   "recovered": 0.0935,
+   "model": 0.1
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.9,
+   "k": 3,
+   "recovered": 0.276,
+   "model": 0.271
+  },
+  {
+   "method": "ETHlc-finalized",
+   "p": 0.9,
+   "k": 8,
+   "recovered": 0.5645,
+   "model": 0.5695
+  }
+ ],
+ "h21": {
+  "ETHfull-finalized|300|0.0": 1.0,
+  "ETHfull-finalized|300|0.1": 1.0,
+  "ETHfull-finalized|300|0.3": 1.0,
+  "ETHfull-finalized|300|0.5": 1.0,
+  "ETHfull-finalized|300|0.7": 1.0,
+  "ETHfull-finalized|300|0.9": 1.0,
+  "ETHfull-finalized|86400|0.0": 1.0,
+  "ETHfull-finalized|86400|0.1": 1.0,
+  "ETHfull-finalized|86400|0.3": 1.0,
+  "ETHfull-finalized|86400|0.5": 1.0,
+  "ETHfull-finalized|86400|0.7": 1.0,
+  "ETHfull-finalized|86400|0.9": 1.0,
+  "ETHfull-latest|300|0.0": 1.0,
+  "ETHfull-latest|300|0.1": 1.0,
+  "ETHfull-latest|300|0.3": 1.0,
+  "ETHfull-latest|300|0.5": 1.0,
+  "ETHfull-latest|300|0.7": 1.0,
+  "ETHfull-latest|300|0.9": 1.0,
+  "ETHfull-latest|86400|0.0": 1.0,
+  "ETHfull-latest|86400|0.1": 1.0,
+  "ETHfull-latest|86400|0.3": 1.0,
+  "ETHfull-latest|86400|0.5": 1.0,
+  "ETHfull-latest|86400|0.7": 1.0,
+  "ETHfull-latest|86400|0.9": 1.0,
+  "ETHlc-finalized|300|0.0": 1.0,
+  "ETHlc-finalized|300|0.1": 1.0,
+  "ETHlc-finalized|300|0.3": 1.0,
+  "ETHlc-finalized|300|0.5": 1.0,
+  "ETHlc-finalized|300|0.7": 1.0,
+  "ETHlc-finalized|300|0.9": 1.0,
+  "ETHlc-finalized|86400|0.0": 1.0,
+  "ETHlc-finalized|86400|0.1": 0.998,
+  "ETHlc-finalized|86400|0.3": 0.9755,
+  "ETHlc-finalized|86400|0.5": 0.881,
+  "ETHlc-finalized|86400|0.7": 0.6645,
+  "ETHlc-finalized|86400|0.9": 0.2685,
+  "ETHlc-latest|300|0.0": 1.0,
+  "ETHlc-latest|300|0.1": 0.9985,
+  "ETHlc-latest|300|0.3": 0.9725,
+  "ETHlc-latest|300|0.5": 0.8775,
+  "ETHlc-latest|300|0.7": 0.6665,
+  "ETHlc-latest|300|0.9": 0.262,
+  "ETHlc-latest|86400|0.0": 1.0,
+  "ETHlc-latest|86400|0.1": 0.9995,
+  "ETHlc-latest|86400|0.3": 0.9795,
+  "ETHlc-latest|86400|0.5": 0.8715,
+  "ETHlc-latest|86400|0.7": 0.631,
+  "ETHlc-latest|86400|0.9": 0.282,
+  "ETHrpc-finalized|300|0.0": 1.0,
+  "ETHrpc-finalized|300|0.1": 1.0,
+  "ETHrpc-finalized|300|0.3": 1.0,
+  "ETHrpc-finalized|300|0.5": 1.0,
+  "ETHrpc-finalized|300|0.7": 1.0,
+  "ETHrpc-finalized|300|0.9": 1.0,
+  "ETHrpc-finalized|86400|0.0": 1.0,
+  "ETHrpc-finalized|86400|0.1": 1.0,
+  "ETHrpc-finalized|86400|0.3": 1.0,
+  "ETHrpc-finalized|86400|0.5": 1.0,
+  "ETHrpc-finalized|86400|0.7": 1.0,
+  "ETHrpc-finalized|86400|0.9": 1.0,
+  "ETHrpc-latest|300|0.0": 1.0,
+  "ETHrpc-latest|300|0.1": 1.0,
+  "ETHrpc-latest|300|0.3": 1.0,
+  "ETHrpc-latest|300|0.5": 1.0,
+  "ETHrpc-latest|300|0.7": 1.0,
+  "ETHrpc-latest|300|0.9": 1.0,
+  "ETHrpc-latest|86400|0.0": 1.0,
+  "ETHrpc-latest|86400|0.1": 1.0,
+  "ETHrpc-latest|86400|0.3": 1.0,
+  "ETHrpc-latest|86400|0.5": 1.0,
+  "ETHrpc-latest|86400|0.7": 1.0,
+  "ETHrpc-latest|86400|0.9": 1.0,
+  "HTTP-T1h|300|0.0": 1.0,
+  "HTTP-T1h|300|0.1": 1.0,
+  "HTTP-T1h|300|0.3": 1.0,
+  "HTTP-T1h|300|0.5": 1.0,
+  "HTTP-T1h|300|0.7": 1.0,
+  "HTTP-T1h|300|0.9": 1.0,
+  "HTTP-T1h|86400|0.0": 1.0,
+  "HTTP-T1h|86400|0.1": 0.999,
+  "HTTP-T1h|86400|0.3": 0.9705,
+  "HTTP-T1h|86400|0.5": 0.872,
+  "HTTP-T1h|86400|0.7": 0.6445,
+  "HTTP-T1h|86400|0.9": 0.2705
+ },
+ "chart_adaptive": [
+  {
+   "method": "HTTP-T15m",
+   "t": 60,
+   "recovered": 0.0995,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "HTTP-T15m",
+   "t": 300,
+   "recovered": 0.48,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "HTTP-T15m",
+   "t": 900,
+   "recovered": 1.0,
+   "mean_queries": 2.0025
+  },
+  {
+   "method": "HTTP-T15m",
+   "t": 1800,
+   "recovered": 1.0,
+   "mean_queries": 2.0245
+  },
+  {
+   "method": "HTTP-T15m",
+   "t": 3600,
+   "recovered": 1.0,
+   "mean_queries": 1.9585
+  },
+  {
+   "method": "HTTP-T15m",
+   "t": 7200,
+   "recovered": 1.0,
+   "mean_queries": 2.0235
+  },
+  {
+   "method": "HTTP-T15m",
+   "t": 21600,
+   "recovered": 1.0,
+   "mean_queries": 2.0585
+  },
+  {
+   "method": "HTTP-T15m",
+   "t": 86400,
+   "recovered": 1.0,
+   "mean_queries": 1.9445
+  },
+  {
+   "method": "HTTP-T15m",
+   "t": 172800,
+   "recovered": 1.0,
+   "mean_queries": 2.0365
+  },
+  {
+   "method": "HTTP-T1h",
+   "t": 60,
+   "recovered": 0.0895,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "t": 300,
+   "recovered": 0.498,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "t": 900,
+   "recovered": 0.482,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "t": 1800,
+   "recovered": 0.5025,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "t": 3600,
+   "recovered": 1.0,
+   "mean_queries": 1.976
+  },
+  {
+   "method": "HTTP-T1h",
+   "t": 7200,
+   "recovered": 1.0,
+   "mean_queries": 1.9925
+  },
+  {
+   "method": "HTTP-T1h",
+   "t": 21600,
+   "recovered": 1.0,
+   "mean_queries": 2.002
+  },
+  {
+   "method": "HTTP-T1h",
+   "t": 86400,
+   "recovered": 1.0,
+   "mean_queries": 2.0275
+  },
+  {
+   "method": "HTTP-T1h",
+   "t": 172800,
+   "recovered": 1.0,
+   "mean_queries": 1.9855
+  },
+  {
+   "method": "HTTP-T24h",
+   "t": 60,
+   "recovered": 0.113,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "HTTP-T24h",
+   "t": 300,
+   "recovered": 0.507,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "HTTP-T24h",
+   "t": 900,
+   "recovered": 0.4855,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "HTTP-T24h",
+   "t": 1800,
+   "recovered": 0.4785,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "HTTP-T24h",
+   "t": 3600,
+   "recovered": 0.492,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "HTTP-T24h",
+   "t": 7200,
+   "recovered": 0.489,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "HTTP-T24h",
+   "t": 21600,
+   "recovered": 0.513,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "HTTP-T24h",
+   "t": 86400,
+   "recovered": 1.0,
+   "mean_queries": 2.0335
+  },
+  {
+   "method": "HTTP-T24h",
+   "t": 172800,
+   "recovered": 1.0,
+   "mean_queries": 2.0085
+  },
+  {
+   "method": "ETHlc-latest",
+   "t": 60,
+   "recovered": 1.0,
+   "mean_queries": 2.039
+  },
+  {
+   "method": "ETHlc-latest",
+   "t": 300,
+   "recovered": 1.0,
+   "mean_queries": 2.0745
+  },
+  {
+   "method": "ETHlc-latest",
+   "t": 900,
+   "recovered": 1.0,
+   "mean_queries": 1.989
+  },
+  {
+   "method": "ETHlc-latest",
+   "t": 1800,
+   "recovered": 1.0,
+   "mean_queries": 2.0185
+  },
+  {
+   "method": "ETHlc-latest",
+   "t": 3600,
+   "recovered": 1.0,
+   "mean_queries": 2.022
+  },
+  {
+   "method": "ETHlc-latest",
+   "t": 7200,
+   "recovered": 1.0,
+   "mean_queries": 1.9885
+  },
+  {
+   "method": "ETHlc-latest",
+   "t": 21600,
+   "recovered": 1.0,
+   "mean_queries": 1.961
+  },
+  {
+   "method": "ETHlc-latest",
+   "t": 86400,
+   "recovered": 1.0,
+   "mean_queries": 2.0335
+  },
+  {
+   "method": "ETHlc-latest",
+   "t": 172800,
+   "recovered": 1.0,
+   "mean_queries": 2.009
+  },
+  {
+   "method": "ETHlc-finalized",
+   "t": 60,
+   "recovered": 0.0,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "t": 300,
+   "recovered": 0.0,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "t": 900,
+   "recovered": 0.3805,
+   "mean_queries": 1.397
+  },
+  {
+   "method": "ETHlc-finalized",
+   "t": 1800,
+   "recovered": 1.0,
+   "mean_queries": 2.034
+  },
+  {
+   "method": "ETHlc-finalized",
+   "t": 3600,
+   "recovered": 1.0,
+   "mean_queries": 2.012
+  },
+  {
+   "method": "ETHlc-finalized",
+   "t": 7200,
+   "recovered": 1.0,
+   "mean_queries": 2.073
+  },
+  {
+   "method": "ETHlc-finalized",
+   "t": 21600,
+   "recovered": 1.0,
+   "mean_queries": 2.045
+  },
+  {
+   "method": "ETHlc-finalized",
+   "t": 86400,
+   "recovered": 1.0,
+   "mean_queries": 2.012
+  },
+  {
+   "method": "ETHlc-finalized",
+   "t": 172800,
+   "recovered": 1.0,
+   "mean_queries": 2.007
+  },
+  {
+   "method": "ETHrpc-latest",
+   "t": 60,
+   "recovered": 0.491,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "t": 300,
+   "recovered": 0.5025,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "t": 900,
+   "recovered": 0.497,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "t": 1800,
+   "recovered": 0.4705,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "t": 3600,
+   "recovered": 0.51,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "t": 7200,
+   "recovered": 0.498,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "t": 21600,
+   "recovered": 0.4965,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "t": 86400,
+   "recovered": 0.484,
+   "mean_queries": 1.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "t": 172800,
+   "recovered": 0.5045,
+   "mean_queries": 1.0
+  }
+ ],
+ "adaptive_queries": {
+  "0.3": {
+   "ETHlc-finalized": 1.3,
+   "ETHlc-latest": 1.42,
+   "ETHrpc-latest": 1.0,
+   "HTTP-T15m": 1.33,
+   "HTTP-T1h": 1.24,
+   "HTTP-T24h": 1.09
+  },
+  "0.5": {
+   "ETHlc-finalized": 1.73,
+   "ETHlc-latest": 2.02,
+   "ETHrpc-latest": 1.0,
+   "HTTP-T15m": 1.78,
+   "HTTP-T1h": 1.55,
+   "HTTP-T24h": 1.23
+  },
+  "0.7": {
+   "ETHlc-finalized": 2.64,
+   "ETHlc-latest": 3.35,
+   "ETHrpc-latest": 1.0,
+   "HTTP-T15m": 2.82,
+   "HTTP-T1h": 2.31,
+   "HTTP-T24h": 1.52
+  },
+  "0.9": {
+   "ETHlc-finalized": 6.04,
+   "ETHlc-latest": 8.16,
+   "ETHrpc-latest": 1.0,
+   "HTTP-T15m": 6.61,
+   "HTTP-T1h": 5.0,
+   "HTTP-T24h": 2.59
+  }
+ },
+ "e3a": [
+  {
+   "method": "HTTP-T1h",
+   "t": 300,
+   "storage": "alive",
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_index": 0.0,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "t": 300,
+   "storage": "lost",
+   "recovered": 0.9745,
+   "misrecovered": 0.0,
+   "fail_index": 0.0,
+   "fail_storage": 0.0255
+  },
+  {
+   "method": "HTTP-T1h",
+   "t": 3600,
+   "storage": "alive",
+   "recovered": 0.972,
+   "misrecovered": 0.0,
+   "fail_index": 0.028,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "t": 3600,
+   "storage": "lost",
+   "recovered": 0.9725,
+   "misrecovered": 0.0,
+   "fail_index": 0.0275,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "t": 86400,
+   "storage": "alive",
+   "recovered": 0.9745,
+   "misrecovered": 0.0,
+   "fail_index": 0.0255,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "t": 86400,
+   "storage": "lost",
+   "recovered": 0.9755,
+   "misrecovered": 0.0,
+   "fail_index": 0.0245,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "HTTP-T15m",
+   "t": 300,
+   "storage": "alive",
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_index": 0.0,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "HTTP-T15m",
+   "t": 300,
+   "storage": "lost",
+   "recovered": 0.9735,
+   "misrecovered": 0.0,
+   "fail_index": 0.0,
+   "fail_storage": 0.0265
+  },
+  {
+   "method": "HTTP-T15m",
+   "t": 3600,
+   "storage": "alive",
+   "recovered": 0.9745,
+   "misrecovered": 0.0,
+   "fail_index": 0.0255,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "HTTP-T15m",
+   "t": 3600,
+   "storage": "lost",
+   "recovered": 0.972,
+   "misrecovered": 0.0,
+   "fail_index": 0.028,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "HTTP-T15m",
+   "t": 86400,
+   "storage": "alive",
+   "recovered": 0.975,
+   "misrecovered": 0.0,
+   "fail_index": 0.025,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "HTTP-T15m",
+   "t": 86400,
+   "storage": "lost",
+   "recovered": 0.9755,
+   "misrecovered": 0.0,
+   "fail_index": 0.0245,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "t": 300,
+   "storage": "alive",
+   "recovered": 0.3555,
+   "misrecovered": 0.6445,
+   "fail_index": 0.0,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "t": 300,
+   "storage": "lost",
+   "recovered": 0.3515,
+   "misrecovered": 0.6485,
+   "fail_index": 0.0,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "t": 3600,
+   "storage": "alive",
+   "recovered": 0.3375,
+   "misrecovered": 0.6625,
+   "fail_index": 0.0,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "t": 3600,
+   "storage": "lost",
+   "recovered": 0.358,
+   "misrecovered": 0.642,
+   "fail_index": 0.0,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "t": 86400,
+   "storage": "alive",
+   "recovered": 0.3485,
+   "misrecovered": 0.6515,
+   "fail_index": 0.0,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "t": 86400,
+   "storage": "lost",
+   "recovered": 0.3445,
+   "misrecovered": 0.6555,
+   "fail_index": 0.0,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "t": 300,
+   "storage": "alive",
+   "recovered": 0.979,
+   "misrecovered": 0.0,
+   "fail_index": 0.021,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "t": 300,
+   "storage": "lost",
+   "recovered": 0.9705,
+   "misrecovered": 0.0,
+   "fail_index": 0.0295,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "t": 3600,
+   "storage": "alive",
+   "recovered": 0.973,
+   "misrecovered": 0.0,
+   "fail_index": 0.027,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "t": 3600,
+   "storage": "lost",
+   "recovered": 0.973,
+   "misrecovered": 0.0,
+   "fail_index": 0.027,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "t": 86400,
+   "storage": "alive",
+   "recovered": 0.976,
+   "misrecovered": 0.0,
+   "fail_index": 0.024,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "t": 86400,
+   "storage": "lost",
+   "recovered": 0.967,
+   "misrecovered": 0.0,
+   "fail_index": 0.033,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "t": 300,
+   "storage": "alive",
+   "recovered": 0.979,
+   "misrecovered": 0.0,
+   "fail_index": 0.021,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "t": 300,
+   "storage": "lost",
+   "recovered": 0.0,
+   "misrecovered": 0.0,
+   "fail_index": 0.0285,
+   "fail_storage": 0.9715
+  },
+  {
+   "method": "ETHlc-finalized",
+   "t": 3600,
+   "storage": "alive",
+   "recovered": 0.977,
+   "misrecovered": 0.0,
+   "fail_index": 0.023,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "t": 3600,
+   "storage": "lost",
+   "recovered": 0.976,
+   "misrecovered": 0.0,
+   "fail_index": 0.024,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "t": 86400,
+   "storage": "alive",
+   "recovered": 0.973,
+   "misrecovered": 0.0,
+   "fail_index": 0.027,
+   "fail_storage": 0.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "t": 86400,
+   "storage": "lost",
+   "recovered": 0.977,
+   "misrecovered": 0.0,
+   "fail_index": 0.023,
+   "fail_storage": 0.0
+  }
+ ],
+ "e3b": {
+  "equiv_redirect|ETHlc-finalized|alive|misrecovered": 0.0,
+  "equiv_redirect|ETHlc-finalized|lost|misrecovered": 0.0,
+  "equiv_redirect|ETHlc-finalized|alive|recovered": 1.0,
+  "equiv_redirect|ETHlc-finalized|lost|recovered": 0.6667,
+  "equiv_redirect|ETHlc-latest|alive|misrecovered": 0.0,
+  "equiv_redirect|ETHlc-latest|lost|misrecovered": 0.0,
+  "equiv_redirect|ETHlc-latest|alive|recovered": 1.0,
+  "equiv_redirect|ETHlc-latest|lost|recovered": 1.0,
+  "equiv_redirect|HTTP-T15m|alive|misrecovered": 1.0,
+  "equiv_redirect|HTTP-T15m|lost|misrecovered": 1.0,
+  "equiv_redirect|HTTP-T15m|alive|recovered": 0.0,
+  "equiv_redirect|HTTP-T15m|lost|recovered": 0.0,
+  "equiv_redirect|HTTP-T1h|alive|misrecovered": 1.0,
+  "equiv_redirect|HTTP-T1h|lost|misrecovered": 1.0,
+  "equiv_redirect|HTTP-T1h|alive|recovered": 0.0,
+  "equiv_redirect|HTTP-T1h|lost|recovered": 0.0,
+  "equiv_withhold|ETHlc-finalized|alive|misrecovered": 0.0,
+  "equiv_withhold|ETHlc-finalized|lost|misrecovered": 0.0,
+  "equiv_withhold|ETHlc-finalized|alive|recovered": 1.0,
+  "equiv_withhold|ETHlc-finalized|lost|recovered": 0.6667,
+  "equiv_withhold|ETHlc-latest|alive|misrecovered": 0.0,
+  "equiv_withhold|ETHlc-latest|lost|misrecovered": 0.0,
+  "equiv_withhold|ETHlc-latest|alive|recovered": 1.0,
+  "equiv_withhold|ETHlc-latest|lost|recovered": 1.0,
+  "equiv_withhold|HTTP-T15m|alive|misrecovered": 0.0,
+  "equiv_withhold|HTTP-T15m|lost|misrecovered": 0.0,
+  "equiv_withhold|HTTP-T15m|alive|recovered": 1.0,
+  "equiv_withhold|HTTP-T15m|lost|recovered": 0.0,
+  "equiv_withhold|HTTP-T1h|alive|misrecovered": 0.0,
+  "equiv_withhold|HTTP-T1h|lost|misrecovered": 0.0,
+  "equiv_withhold|HTTP-T1h|alive|recovered": 1.0,
+  "equiv_withhold|HTTP-T1h|lost|recovered": 0.0
+ },
+ "e3c": [
+  {
+   "method": "HTTP-T1h",
+   "hash_check": true,
+   "p": 0.0,
+   "t": 300,
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "hash_check": true,
+   "p": 0.0,
+   "t": 3600,
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "hash_check": true,
+   "p": 0.5,
+   "t": 300,
+   "recovered": 0.8725,
+   "misrecovered": 0.0,
+   "fail_verify": 0.1275
+  },
+  {
+   "method": "HTTP-T1h",
+   "hash_check": true,
+   "p": 0.5,
+   "t": 3600,
+   "recovered": 0.8755,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "hash_check": true,
+   "p": 0.9,
+   "t": 300,
+   "recovered": 0.256,
+   "misrecovered": 0.0,
+   "fail_verify": 0.744
+  },
+  {
+   "method": "HTTP-T1h",
+   "hash_check": true,
+   "p": 0.9,
+   "t": 3600,
+   "recovered": 0.2715,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "hash_check": false,
+   "p": 0.0,
+   "t": 300,
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "hash_check": false,
+   "p": 0.0,
+   "t": 3600,
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "hash_check": false,
+   "p": 0.5,
+   "t": 300,
+   "recovered": 0.8665,
+   "misrecovered": 0.1335,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "hash_check": false,
+   "p": 0.5,
+   "t": 3600,
+   "recovered": 0.8735,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "hash_check": false,
+   "p": 0.9,
+   "t": 300,
+   "recovered": 0.262,
+   "misrecovered": 0.738,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "HTTP-T1h",
+   "hash_check": false,
+   "p": 0.9,
+   "t": 3600,
+   "recovered": 0.253,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "hash_check": true,
+   "p": 0.0,
+   "t": 300,
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "hash_check": true,
+   "p": 0.0,
+   "t": 3600,
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "hash_check": true,
+   "p": 0.5,
+   "t": 300,
+   "recovered": 0.8675,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "hash_check": true,
+   "p": 0.5,
+   "t": 3600,
+   "recovered": 0.8785,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "hash_check": true,
+   "p": 0.9,
+   "t": 300,
+   "recovered": 0.26,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "hash_check": true,
+   "p": 0.9,
+   "t": 3600,
+   "recovered": 0.2795,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "hash_check": false,
+   "p": 0.0,
+   "t": 300,
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "hash_check": false,
+   "p": 0.0,
+   "t": 3600,
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "hash_check": false,
+   "p": 0.5,
+   "t": 300,
+   "recovered": 0.8775,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "hash_check": false,
+   "p": 0.5,
+   "t": 3600,
+   "recovered": 0.8675,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "hash_check": false,
+   "p": 0.9,
+   "t": 300,
+   "recovered": 0.288,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-latest",
+   "hash_check": false,
+   "p": 0.9,
+   "t": 3600,
+   "recovered": 0.274,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "hash_check": true,
+   "p": 0.0,
+   "t": 300,
+   "recovered": 0.0,
+   "misrecovered": 0.0,
+   "fail_verify": 1.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "hash_check": true,
+   "p": 0.0,
+   "t": 3600,
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "hash_check": true,
+   "p": 0.5,
+   "t": 300,
+   "recovered": 0.0,
+   "misrecovered": 0.0,
+   "fail_verify": 1.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "hash_check": true,
+   "p": 0.5,
+   "t": 3600,
+   "recovered": 0.8835,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "hash_check": true,
+   "p": 0.9,
+   "t": 300,
+   "recovered": 0.0,
+   "misrecovered": 0.0,
+   "fail_verify": 1.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "hash_check": true,
+   "p": 0.9,
+   "t": 3600,
+   "recovered": 0.2785,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "hash_check": false,
+   "p": 0.0,
+   "t": 300,
+   "recovered": 0.0,
+   "misrecovered": 1.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "hash_check": false,
+   "p": 0.0,
+   "t": 3600,
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "hash_check": false,
+   "p": 0.5,
+   "t": 300,
+   "recovered": 0.0,
+   "misrecovered": 1.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "hash_check": false,
+   "p": 0.5,
+   "t": 3600,
+   "recovered": 0.8755,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "hash_check": false,
+   "p": 0.9,
+   "t": 300,
+   "recovered": 0.0,
+   "misrecovered": 1.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHlc-finalized",
+   "hash_check": false,
+   "p": 0.9,
+   "t": 3600,
+   "recovered": 0.2725,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "hash_check": true,
+   "p": 0.0,
+   "t": 300,
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "hash_check": true,
+   "p": 0.0,
+   "t": 3600,
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "hash_check": true,
+   "p": 0.5,
+   "t": 300,
+   "recovered": 0.879,
+   "misrecovered": 0.0,
+   "fail_verify": 0.121
+  },
+  {
+   "method": "ETHrpc-latest",
+   "hash_check": true,
+   "p": 0.5,
+   "t": 3600,
+   "recovered": 0.879,
+   "misrecovered": 0.0,
+   "fail_verify": 0.121
+  },
+  {
+   "method": "ETHrpc-latest",
+   "hash_check": true,
+   "p": 0.9,
+   "t": 300,
+   "recovered": 0.272,
+   "misrecovered": 0.0,
+   "fail_verify": 0.728
+  },
+  {
+   "method": "ETHrpc-latest",
+   "hash_check": true,
+   "p": 0.9,
+   "t": 3600,
+   "recovered": 0.2795,
+   "misrecovered": 0.0,
+   "fail_verify": 0.7205
+  },
+  {
+   "method": "ETHrpc-latest",
+   "hash_check": false,
+   "p": 0.0,
+   "t": 300,
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "hash_check": false,
+   "p": 0.0,
+   "t": 3600,
+   "recovered": 1.0,
+   "misrecovered": 0.0,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "hash_check": false,
+   "p": 0.5,
+   "t": 300,
+   "recovered": 0.8595,
+   "misrecovered": 0.1405,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "hash_check": false,
+   "p": 0.5,
+   "t": 3600,
+   "recovered": 0.8845,
+   "misrecovered": 0.1155,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "hash_check": false,
+   "p": 0.9,
+   "t": 300,
+   "recovered": 0.2615,
+   "misrecovered": 0.7385,
+   "fail_verify": 0.0
+  },
+  {
+   "method": "ETHrpc-latest",
+   "hash_check": false,
+   "p": 0.9,
+   "t": 3600,
+   "recovered": 0.255,
+   "misrecovered": 0.745,
+   "fail_verify": 0.0
+  }
+ ],
+ "e4": [
+  {
+   "T": 900,
+   "outage_s": 0,
+   "strict_lookup_ok": true,
+   "reason": ""
+  },
+  {
+   "T": 900,
+   "outage_s": 600,
+   "strict_lookup_ok": true,
+   "reason": ""
+  },
+  {
+   "T": 900,
+   "outage_s": 1800,
+   "strict_lookup_ok": false,
+   "reason": "expired"
+  },
+  {
+   "T": 900,
+   "outage_s": 7200,
+   "strict_lookup_ok": false,
+   "reason": "expired"
+  },
+  {
+   "T": 900,
+   "outage_s": 43200,
+   "strict_lookup_ok": false,
+   "reason": "expired"
+  },
+  {
+   "T": 900,
+   "outage_s": 172800,
+   "strict_lookup_ok": false,
+   "reason": "expired"
+  },
+  {
+   "T": 3600,
+   "outage_s": 0,
+   "strict_lookup_ok": true,
+   "reason": ""
+  },
+  {
+   "T": 3600,
+   "outage_s": 600,
+   "strict_lookup_ok": true,
+   "reason": ""
+  },
+  {
+   "T": 3600,
+   "outage_s": 1800,
+   "strict_lookup_ok": true,
+   "reason": ""
+  },
+  {
+   "T": 3600,
+   "outage_s": 7200,
+   "strict_lookup_ok": false,
+   "reason": "expired"
+  },
+  {
+   "T": 3600,
+   "outage_s": 43200,
+   "strict_lookup_ok": false,
+   "reason": "expired"
+  },
+  {
+   "T": 3600,
+   "outage_s": 172800,
+   "strict_lookup_ok": false,
+   "reason": "expired"
+  },
+  {
+   "T": 86400,
+   "outage_s": 0,
+   "strict_lookup_ok": true,
+   "reason": ""
+  },
+  {
+   "T": 86400,
+   "outage_s": 600,
+   "strict_lookup_ok": true,
+   "reason": ""
+  },
+  {
+   "T": 86400,
+   "outage_s": 1800,
+   "strict_lookup_ok": true,
+   "reason": ""
+  },
+  {
+   "T": 86400,
+   "outage_s": 7200,
+   "strict_lookup_ok": true,
+   "reason": ""
+  },
+  {
+   "T": 86400,
+   "outage_s": 43200,
+   "strict_lookup_ok": true,
+   "reason": ""
+  },
+  {
+   "T": 86400,
+   "outage_s": 172800,
+   "strict_lookup_ok": false,
+   "reason": "expired"
+  }
+ ],
+ "reflection": {
+  "HTTP delta=60s k=1": [
+   30.074342732853474,
+   56.950418208430314
+  ],
+  "HTTP delta=60s k=3": [
+   12.338145089717177,
+   37.8267848510017
+  ],
+  "HTTP delta=60s k=5": [
+   7.754315981713843,
+   27.019592391997936
+  ],
+  "HTTP delta=300s k=1": [
+   150.53248237819645,
+   284.8724425157321
+  ],
+  "HTTP delta=300s k=3": [
+   61.885103722184354,
+   189.6827109840018
+  ],
+  "HTTP delta=300s k=5": [
+   38.725184605234645,
+   135.12994427763118
+  ],
+  "HTTP delta=900s k=1": [
+   449.6353880817659,
+   854.9685976102696
+  ],
+  "HTTP delta=900s k=3": [
+   185.06642743267062,
+   568.2774196105219
+  ],
+  "HTTP delta=900s k=5": [
+   116.92882627977758,
+   405.6313484989919
+  ],
+  "ETH finalized (measured, 32 slot positions)": [
+   954.0,
+   1121.4
+  ],
+  "ETH latest": [
+   0.0,
+   0.0
+  ]
+ },
+ "finality_slots": {
+  "min": 64,
+  "max": 95
+ },
+ "lc_proof_bytes_median": 7932.5,
+ "lc_verify_ms_median": 4.377022500001715,
+ "http_verify_ms": 0.19187870499990822,
+ "http_snapshot_bytes_32": 6987,
+ "http_bytes_per_entry": 218.34375
+}

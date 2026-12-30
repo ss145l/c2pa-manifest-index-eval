@@ -1,0 +1,17 @@
+operation,mode,pending,gas_used
+deploy,-,0,971601
+register (W = 24 h),-,0,125109
+propose (delayed),-,0,87163
+approveRecover (1st),-,0,58688
+approveRecover (2nd),-,0,61675
+guardian total,batch,1,120363
+execute (after W),-,0,40722
+approveReject (1st),-,0,52059
+approveReject (2nd),-,0,39458
+guardian total,individual,1,211282
+guardian total,batch,5,120363
+guardian total,individual,5,577302
+guardian total,batch,20,120363
+guardian total,individual,20,1950561
+register (W = 0),-,0,125073
+propose (immediate),-,0,44921

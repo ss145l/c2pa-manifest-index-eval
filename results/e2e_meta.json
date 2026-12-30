@@ -1,0 +1,18 @@
+{
+ "gas": {
+  "register": 183259,
+  "update": 61144
+ },
+ "http_snapshot_bytes": 70763,
+ "n_registered": 320,
+ "n_distributed": 1520,
+ "store_bytes_median": 3771,
+ "c2pa_validations": 1535,
+ "c2pa_ms_median": 1.0,
+ "c2pa_failure_codes": {
+  "assertion.dataHash.mismatch": 40
+ },
+ "reps": 50,
+ "t_read": 7200,
+ "http_expiry": 3600
+}

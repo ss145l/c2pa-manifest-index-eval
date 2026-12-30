@@ -1,0 +1,86 @@
+contract,operation,case,gas_local,gas_fork,diff,ok_local,ok_fork
+ManifestIndex,deploy,-,450065,450065,0,True,True
+ManifestIndex,register,1 URL (81 B) -> 1 URL (73 B),183235,183235,0,True,True
+ManifestIndex,update (1st),1 URL (81 B) -> 1 URL (73 B),58320,58320,0,True,True
+ManifestIndex,update (2nd),1 URL (81 B) -> 1 URL (73 B),58416,58416,0,True,True
+ManifestIndex,register,1 URL (81 B) -> 2 URLs (155 B),183247,183247,0,True,True
+ManifestIndex,update (1st),1 URL (81 B) -> 2 URLs (155 B),98866,98866,0,True,True
+ManifestIndex,update (2nd),1 URL (81 B) -> 2 URLs (155 B),53324,53324,0,True,True
+ManifestIndex,register,short (23 B) -> short (23 B),115204,115204,0,True,True
+ManifestIndex,update (1st),short (23 B) -> short (23 B),41546,41546,0,True,True
+ManifestIndex,update (2nd),short (23 B) -> short (23 B),41546,41546,0,True,True
+ManifestIndexLog,deploy,-,309571,309571,0,True,True
+ManifestIndexLog,register,1 URL (81 B) -> 1 URL (73 B),94173,94173,0,True,True
+ManifestIndexLog,update (1st),1 URL (81 B) -> 1 URL (73 B),40354,40354,0,True,True
+ManifestIndexLog,update (2nd),1 URL (81 B) -> 1 URL (73 B),40450,40450,0,True,True
+ManifestIndexLog,register,1 URL (81 B) -> 2 URLs (155 B),94161,94161,0,True,True
+ManifestIndexLog,update (1st),1 URL (81 B) -> 2 URLs (155 B),42124,42124,0,True,True
+ManifestIndexLog,update (2nd),1 URL (81 B) -> 2 URLs (155 B),40438,40438,0,True,True
+ManifestIndexLog,register,short (23 B) -> short (23 B),92679,92679,0,True,True
+ManifestIndexLog,update (1st),short (23 B) -> short (23 B),38956,38956,0,True,True
+ManifestIndexLog,update (2nd),short (23 B) -> short (23 B),38956,38956,0,True,True
+ManifestCommit,deploy,-,215860,215860,0,True,True
+ManifestCommit,register (commit + body event),asset 0,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 0,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 1,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 1,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 2,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 2,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 3,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 3,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 4,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 4,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 5,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 5,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 6,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 6,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 7,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 7,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 8,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 8,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 9,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 9,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 10,56778,56778,0,True,True
+ManifestCommit,update (commit + body event),asset 10,39183,39183,0,True,True
+ManifestCommit,register (commit + body event),asset 11,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 11,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 12,56778,56778,0,True,True
+ManifestCommit,update (commit + body event),asset 12,39183,39183,0,True,True
+ManifestCommit,register (commit + body event),asset 13,56778,56778,0,True,True
+ManifestCommit,update (commit + body event),asset 13,39183,39183,0,True,True
+ManifestCommit,register (commit + body event),asset 14,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 14,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 15,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 15,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 16,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 16,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 17,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 17,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 18,56778,56778,0,True,True
+ManifestCommit,update (commit + body event),asset 18,39183,39183,0,True,True
+ManifestCommit,register (commit + body event),asset 19,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 19,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 20,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 20,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 21,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 21,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 22,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 22,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 23,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 23,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 24,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 24,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 25,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 25,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 26,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 26,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 27,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 27,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 28,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 28,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 29,56790,56790,0,True,True
+ManifestCommit,update (commit + body event),asset 29,39195,39195,0,True,True
+ManifestCommit,register (commit + body event),asset 30,56778,56778,0,True,True
+ManifestCommit,update (commit + body event),asset 30,39183,39183,0,True,True
+ManifestCommit,register (commit + body event),asset 31,56778,56778,0,True,True
+ManifestCommit,update (commit + body event),asset 31,39183,39183,0,True,True

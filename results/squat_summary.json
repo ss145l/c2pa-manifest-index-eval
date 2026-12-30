@@ -1,0 +1,63 @@
+{
+ "chain": {
+  "0": {
+   "key": "label (no attacker)",
+   "n": 320,
+   "owner_tx_ok": 320,
+   "attacker_tx_ok": 0,
+   "owner_holds_entry": 320
+  },
+  "A": {
+   "key": "manifest label",
+   "n": 320,
+   "owner_tx_ok": 0,
+   "attacker_tx_ok": 320,
+   "owner_holds_entry": 0
+  },
+  "B": {
+   "key": "PDQ soft-binding value",
+   "n": 320,
+   "owner_tx_ok": 0,
+   "attacker_tx_ok": 320,
+   "owner_holds_entry": 0
+  },
+  "C": {
+   "key": "keccak(owner, salt)",
+   "n": 320,
+   "owner_tx_ok": 320,
+   "attacker_tx_ok": 320,
+   "owner_holds_entry": 320
+  }
+ },
+ "reader": {
+  "a": {
+   "n": 20,
+   "accepted": 0,
+   "same_label": 20,
+   "failures": [
+    "assertion.dataHash.mismatch"
+   ]
+  },
+  "b": {
+   "n": 20,
+   "accepted": 20,
+   "same_label": 20,
+   "failures": [
+    "assertion.dataHash.mismatch"
+   ]
+  },
+  "c": {
+   "n": 20,
+   "accepted": 20,
+   "same_label": 20,
+   "failures": [
+    "assertion.dataHash.mismatch"
+   ]
+  }
+ },
+ "exact_key_lookup_share": {
+  "a": 1.0,
+  "b": 0.603125,
+  "c": 0.0
+ }
+}

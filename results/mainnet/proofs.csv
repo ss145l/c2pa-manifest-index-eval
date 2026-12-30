@@ -1,0 +1,397 @@
+t,endpoint,target,block,account_nodes,account_bytes,storage_bytes,total_bytes,fetch_ms,verify_ms,ok,error
+1798279877.086,publicnode,deposit,26713753,8,3743,5108,12594,6803.2,1.424,1,
+1798279883.900,publicnode,weth,26713753,,,,,,,0,TimeoutError:The read operation timed out
+1798279898.953,publicnode,usdc,26713753,9,3847,22076,29770,2159.1,2.445,1,
+1798279901.125,llamarpc,deposit,26713753,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798279901.403,llamarpc,weth,26713753,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798279901.653,llamarpc,usdc,26713753,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798279901.905,drpc,deposit,26713753,8,3743,5108,12594,128.7,1.445,1,
+1798279902.042,drpc,weth,26713753,9,3794,20260,27848,134.0,2.281,1,
+1798279902.187,drpc,usdc,26713753,9,3847,22076,29770,141.7,2.413,1,
+1798279902.342,1rpc,deposit,26713753,8,3743,5108,12594,1159.6,1.482,1,
+1798279903.509,1rpc,weth,26713753,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798279903.607,1rpc,usdc,26713753,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798279903.682,flashbots,deposit,26713753,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798279903.895,flashbots,weth,26713753,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798279903.982,flashbots,usdc,26713753,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798279904.066,tenderly,deposit,26713753,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798279904.110,tenderly,weth,26713753,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798279904.150,tenderly,usdc,26713753,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280024.801,publicnode,deposit,26713785,,,,,,,0,TimeoutError:The read operation timed out
+1798280039.857,publicnode,weth,26713785,9,3794,20260,27848,17607.3,2.292,1,
+1798280057.476,publicnode,usdc,26713785,,,,,,,0,TimeoutError:The read operation timed out
+1798280076.037,llamarpc,deposit,26713785,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280076.345,llamarpc,weth,26713785,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280076.606,llamarpc,usdc,26713785,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280076.868,drpc,deposit,26713785,8,3743,5108,12594,138.1,1.398,1,
+1798280077.013,drpc,weth,26713785,9,3794,20260,27848,150.7,2.293,1,
+1798280077.176,drpc,usdc,26713785,9,3847,22076,29770,151.7,2.457,1,
+1798280077.340,1rpc,deposit,26713785,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280077.417,1rpc,weth,26713785,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280077.494,1rpc,usdc,26713785,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280077.566,flashbots,deposit,26713785,8,3743,5108,12594,251.2,1.430,1,
+1798280077.825,flashbots,weth,26713785,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798280077.900,flashbots,usdc,26713785,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798280077.985,tenderly,deposit,26713785,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280078.025,tenderly,weth,26713785,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280078.071,tenderly,usdc,26713785,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280198.755,publicnode,deposit,26713785,,,,,,,0,TimeoutError:The read operation timed out
+1798280219.540,publicnode,weth,26713785,9,3794,20260,27848,4708.8,2.347,1,
+1798280224.260,publicnode,usdc,26713785,9,3847,22076,29770,6089.8,2.451,1,
+1798280230.363,llamarpc,deposit,26713785,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280230.618,llamarpc,weth,26713785,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280230.881,llamarpc,usdc,26713785,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280231.147,drpc,deposit,26713785,8,3743,5108,12594,162.2,1.428,1,
+1798280231.316,drpc,weth,26713785,9,3794,20260,27848,140.9,2.294,1,
+1798280231.469,drpc,usdc,26713785,9,3847,22076,29770,141.0,2.438,1,
+1798280231.623,1rpc,deposit,26713785,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280231.707,1rpc,weth,26713785,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280231.777,1rpc,usdc,26713785,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280231.848,flashbots,deposit,26713785,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798280232.041,flashbots,weth,26713785,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798280232.235,flashbots,usdc,26713785,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798280232.434,tenderly,deposit,26713785,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280232.468,tenderly,weth,26713785,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280232.518,tenderly,usdc,26713785,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280353.247,publicnode,deposit,26713816,,,,,,,0,TimeoutError:The read operation timed out
+1798280368.293,publicnode,weth,26713816,,,,,,,0,TimeoutError:The read operation timed out
+1798280396.129,publicnode,usdc,26713816,9,3847,22076,29770,16372.6,2.954,1,
+1798280412.516,llamarpc,deposit,26713816,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280412.765,llamarpc,weth,26713816,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280413.017,llamarpc,usdc,26713816,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280413.278,drpc,deposit,26713816,8,3743,5108,12594,118.9,1.425,1,
+1798280413.404,drpc,weth,26713816,9,3794,20260,27848,180.7,2.255,1,
+1798280413.597,drpc,usdc,26713816,9,3847,22076,29770,146.3,2.429,1,
+1798280413.756,1rpc,deposit,26713816,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280413.830,1rpc,weth,26713816,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280413.998,1rpc,usdc,26713816,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280414.085,flashbots,deposit,26713816,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798280414.290,flashbots,weth,26713816,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798280414.368,flashbots,usdc,26713816,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798280414.452,tenderly,deposit,26713816,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280414.490,tenderly,weth,26713816,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280414.526,tenderly,usdc,26713816,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280535.295,publicnode,deposit,26713816,,,,,,,0,TimeoutError:The read operation timed out
+1798280556.093,publicnode,weth,26713816,9,3794,20260,27848,7069.8,2.254,1,
+1798280563.174,publicnode,usdc,26713816,,,,,,,0,TimeoutError:The read operation timed out
+1798280579.638,llamarpc,deposit,26713816,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280579.896,llamarpc,weth,26713816,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280580.161,llamarpc,usdc,26713816,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280580.412,drpc,deposit,26713816,8,3743,5108,12594,128.7,1.590,1,
+1798280580.549,drpc,weth,26713816,9,3794,20260,27848,129.7,2.287,1,
+1798280580.690,drpc,usdc,26713816,9,3847,22076,29770,140.6,2.477,1,
+1798280580.844,1rpc,deposit,26713816,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280580.919,1rpc,weth,26713816,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280580.993,1rpc,usdc,26713816,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280581.074,flashbots,deposit,26713816,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798280581.154,flashbots,weth,26713816,9,3794,20260,27848,278.9,2.266,1,
+1798280581.444,flashbots,usdc,26713816,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798280581.534,tenderly,deposit,26713816,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280581.572,tenderly,weth,26713816,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280581.613,tenderly,usdc,26713816,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280702.328,publicnode,deposit,26713848,,,,,,,0,TimeoutError:The read operation timed out
+1798280717.382,publicnode,weth,26713848,,,,,,,0,TimeoutError:The read operation timed out
+1798280735.821,publicnode,usdc,26713848,,,,,,,0,TimeoutError:The read operation timed out
+1798280757.995,llamarpc,deposit,26713848,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280758.246,llamarpc,weth,26713848,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280758.511,llamarpc,usdc,26713848,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280758.762,drpc,deposit,26713848,8,3743,5108,12594,120.8,1.463,1,
+1798280758.890,drpc,weth,26713848,9,3794,20260,27848,132.5,2.256,1,
+1798280759.035,drpc,usdc,26713848,9,3847,22076,29770,136.6,2.450,1,
+1798280759.184,1rpc,deposit,26713848,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280759.263,1rpc,weth,26713848,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280759.444,1rpc,usdc,26713848,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280759.536,flashbots,deposit,26713848,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798280759.625,flashbots,weth,26713848,9,3794,20260,27848,236.8,2.271,1,
+1798280759.873,flashbots,usdc,26713848,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798280759.956,tenderly,deposit,26713848,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280759.994,tenderly,weth,26713848,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280760.040,tenderly,usdc,26713848,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280880.790,publicnode,deposit,26713848,,,,,,,0,TimeoutError:The read operation timed out
+1798280895.839,publicnode,weth,26713848,,,,,,,0,TimeoutError:The read operation timed out
+1798280910.886,publicnode,usdc,26713848,,,,,,,0,TimeoutError:The read operation timed out
+1798280925.936,llamarpc,deposit,26713848,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280926.205,llamarpc,weth,26713848,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280926.455,llamarpc,usdc,26713848,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798280926.701,drpc,deposit,26713848,8,3743,5108,12594,118.2,1.421,1,
+1798280926.826,drpc,weth,26713848,9,3794,20260,27848,111.4,2.184,1,
+1798280926.949,drpc,usdc,26713848,9,3847,22076,29770,119.1,2.424,1,
+1798280927.080,1rpc,deposit,26713848,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280927.179,1rpc,weth,26713848,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280927.253,1rpc,usdc,26713848,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798280927.467,flashbots,deposit,26713848,8,3743,5108,12594,210.6,1.427,1,
+1798280927.685,flashbots,weth,26713848,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798280927.760,flashbots,usdc,26713848,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798280927.835,tenderly,deposit,26713848,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280927.867,tenderly,weth,26713848,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798280927.907,tenderly,usdc,26713848,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281048.599,publicnode,deposit,26713879,,,,,,,0,TimeoutError:The read operation timed out
+1798281063.649,publicnode,weth,26713879,,,,,,,0,TimeoutError:The read operation timed out
+1798281078.708,publicnode,usdc,26713879,,,,,,,0,TimeoutError:The read operation timed out
+1798281093.762,llamarpc,deposit,26713879,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281094.022,llamarpc,weth,26713879,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281094.296,llamarpc,usdc,26713879,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281094.548,drpc,deposit,26713879,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281094.745,drpc,weth,26713879,9,3794,20260,27848,155.3,2.310,1,
+1798281094.912,drpc,usdc,26713879,9,3847,22076,29770,148.0,2.504,1,
+1798281095.073,1rpc,deposit,26713879,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798281095.216,1rpc,weth,26713879,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798281095.770,1rpc,usdc,26713879,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798281095.844,flashbots,deposit,26713879,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798281096.028,flashbots,weth,26713879,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798281096.099,flashbots,usdc,26713879,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798281096.316,tenderly,deposit,26713879,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281096.357,tenderly,weth,26713879,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281096.394,tenderly,usdc,26713879,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281217.278,publicnode,deposit,26713879,,,,,,,0,TimeoutError:The read operation timed out
+1798281232.326,publicnode,weth,26713879,,,,,,,0,TimeoutError:The read operation timed out
+1798281247.377,publicnode,usdc,26713879,,,,,,,0,TimeoutError:The read operation timed out
+1798281262.429,llamarpc,deposit,26713879,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281262.693,llamarpc,weth,26713879,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281262.957,llamarpc,usdc,26713879,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281263.213,drpc,deposit,26713879,8,3743,5108,12594,124.6,1.517,1,
+1798281263.345,drpc,weth,26713879,9,3794,20260,27848,128.1,2.317,1,
+1798281263.487,drpc,usdc,26713879,9,3847,22076,29770,129.5,2.564,1,
+1798281263.629,1rpc,deposit,26713879,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798281263.708,1rpc,weth,26713879,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798281263.801,1rpc,usdc,26713879,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281263.887,flashbots,deposit,26713879,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798281263.972,flashbots,weth,26713879,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798281264.058,flashbots,usdc,26713879,,,,,,,0,"RuntimeError:{'code': 4444, 'message': 'distance to target block exceeds maximum proof window"
+1798281264.141,tenderly,deposit,26713879,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281264.181,tenderly,weth,26713879,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281264.216,tenderly,usdc,26713879,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281384.933,publicnode,deposit,26713879,,,,,,,0,TimeoutError:The read operation timed out
+1798281404.322,publicnode,weth,26713879,,,,,,,0,TimeoutError:The read operation timed out
+1798281419.374,publicnode,usdc,26713879,,,,,,,0,TimeoutError:The read operation timed out
+1798281434.494,llamarpc,deposit,26713879,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281434.745,llamarpc,weth,26713879,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281434.995,llamarpc,usdc,26713879,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281435.242,drpc,deposit,26713879,8,3743,5108,12594,128.4,1.418,1,
+1798281435.378,drpc,weth,26713879,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281435.437,drpc,usdc,26713879,9,3847,22076,29770,159.2,2.478,1,
+1798281435.609,1rpc,deposit,26713879,8,3743,5108,12594,318.2,1.415,1,
+1798281435.934,1rpc,weth,26713879,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798281436.008,1rpc,usdc,26713879,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798281436.089,flashbots,deposit,26713879,8,3743,5108,12594,237.5,1.431,1,
+1798281436.334,flashbots,weth,26713879,9,3794,20260,27848,269.2,2.266,1,
+1798281436.615,flashbots,usdc,26713879,,,,,,,0,"RuntimeError:{'code': 4444, 'message': 'distance to target block exceeds maximum proof window"
+1798281436.690,tenderly,deposit,26713879,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281436.729,tenderly,weth,26713879,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281436.766,tenderly,usdc,26713879,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281557.512,publicnode,deposit,26713911,,,,,,,0,TimeoutError:The read operation timed out
+1798281572.561,publicnode,weth,26713911,9,3794,20260,27848,2179.5,2.247,1,
+1798281574.752,publicnode,usdc,26713911,9,3847,22076,29770,8452.8,2.503,1,
+1798281583.217,llamarpc,deposit,26713911,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281583.474,llamarpc,weth,26713911,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281583.728,llamarpc,usdc,26713911,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281583.979,drpc,deposit,26713911,8,3743,5108,12594,132.1,1.447,1,
+1798281584.119,drpc,weth,26713911,9,3794,20260,27848,135.9,2.265,1,
+1798281584.267,drpc,usdc,26713911,9,3847,22076,29770,135.3,2.443,1,
+1798281584.415,1rpc,deposit,26713911,,,,,,,0,HTTPError:HTTP Error 402: Payment Required
+1798281584.536,1rpc,weth,26713911,9,3794,20260,27848,495.6,2.237,1,
+1798281585.043,1rpc,usdc,26713911,9,3847,22076,29770,699.4,2.435,1,
+1798281585.755,flashbots,deposit,26713911,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798281585.841,flashbots,weth,26713911,9,3794,20260,27848,270.8,2.256,1,
+1798281586.124,flashbots,usdc,26713911,9,3847,22076,29770,229.8,2.430,1,
+1798281586.366,tenderly,deposit,26713911,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281586.405,tenderly,weth,26713911,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281586.440,tenderly,usdc,26713911,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281707.146,publicnode,deposit,26713911,8,3743,5108,12594,8175.1,1.404,1,
+1798281715.328,publicnode,weth,26713911,,,,,,,0,TimeoutError:The read operation timed out
+1798281731.679,publicnode,usdc,26713911,9,3847,22076,29770,3959.8,2.447,1,
+1798281735.652,llamarpc,deposit,26713911,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281735.903,llamarpc,weth,26713911,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281736.152,llamarpc,usdc,26713911,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281736.404,drpc,deposit,26713911,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281736.516,drpc,weth,26713911,9,3794,20260,27848,144.0,2.254,1,
+1798281736.671,drpc,usdc,26713911,9,3847,22076,29770,127.9,3.749,1,
+1798281736.818,1rpc,deposit,26713911,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798281736.884,1rpc,weth,26713911,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798281737.048,1rpc,usdc,26713911,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798281737.118,flashbots,deposit,26713911,8,3743,5108,12594,211.1,1.444,1,
+1798281737.336,flashbots,weth,26713911,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798281737.413,flashbots,usdc,26713911,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798281737.490,tenderly,deposit,26713911,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281737.523,tenderly,weth,26713911,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281737.552,tenderly,usdc,26713911,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281858.254,publicnode,deposit,26713943,,,,,,,0,TimeoutError:The read operation timed out
+1798281876.254,publicnode,weth,26713943,,,,,,,0,TimeoutError:The read operation timed out
+1798281891.305,publicnode,usdc,26713943,,,,,,,0,TimeoutError:The read operation timed out
+1798281906.362,llamarpc,deposit,26713943,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281906.613,llamarpc,weth,26713943,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281906.867,llamarpc,usdc,26713943,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798281907.121,drpc,deposit,26713943,8,3743,5108,12594,123.0,1.454,1,
+1798281907.251,drpc,weth,26713943,9,3794,20260,27848,142.2,2.563,1,
+1798281907.406,drpc,usdc,26713943,9,3847,22076,29770,146.1,2.474,1,
+1798281907.565,1rpc,deposit,26713943,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798281907.649,1rpc,weth,26713943,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798281907.728,1rpc,usdc,26713943,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798281907.800,flashbots,deposit,26713943,8,3743,5108,12594,216.1,1.490,1,
+1798281908.024,flashbots,weth,26713943,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798281908.225,flashbots,usdc,26713943,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798281908.303,tenderly,deposit,26713943,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281908.339,tenderly,weth,26713943,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798281908.378,tenderly,usdc,26713943,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282029.104,publicnode,deposit,26713943,,,,,,,0,TimeoutError:The read operation timed out
+1798282044.153,publicnode,weth,26713943,9,3794,20260,27848,18117.7,2.279,1,
+1798282062.283,publicnode,usdc,26713943,9,3847,22076,29770,16123.2,2.460,1,
+1798282078.419,llamarpc,deposit,26713943,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282078.693,llamarpc,weth,26713943,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282078.942,llamarpc,usdc,26713943,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282079.207,drpc,deposit,26713943,8,3743,5108,12594,132.4,1.654,1,
+1798282079.349,drpc,weth,26713943,9,3794,20260,27848,173.4,2.272,1,
+1798282079.534,drpc,usdc,26713943,9,3847,22076,29770,134.8,2.461,1,
+1798282079.682,1rpc,deposit,26713943,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282079.760,1rpc,weth,26713943,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282079.837,1rpc,usdc,26713943,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282079.936,flashbots,deposit,26713943,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798282080.152,flashbots,weth,26713943,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798282080.362,flashbots,usdc,26713943,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798282080.558,tenderly,deposit,26713943,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282080.599,tenderly,weth,26713943,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282080.640,tenderly,usdc,26713943,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282201.358,publicnode,deposit,26713975,,,,,,,0,TimeoutError:The read operation timed out
+1798282216.401,publicnode,weth,26713975,,,,,,,0,TimeoutError:The read operation timed out
+1798282231.436,publicnode,usdc,26713975,9,3847,22076,29770,10489.3,2.430,1,
+1798282241.938,llamarpc,deposit,26713975,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282242.185,llamarpc,weth,26713975,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282242.432,llamarpc,usdc,26713975,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282242.686,drpc,deposit,26713975,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282242.741,drpc,weth,26713975,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282242.796,drpc,usdc,26713975,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282242.853,1rpc,deposit,26713975,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282242.973,1rpc,weth,26713975,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282243.094,1rpc,usdc,26713975,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282243.216,flashbots,deposit,26713975,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798282243.294,flashbots,weth,26713975,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798282243.368,flashbots,usdc,26713975,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798282243.447,tenderly,deposit,26713975,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282243.481,tenderly,weth,26713975,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282243.515,tenderly,usdc,26713975,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282364.254,publicnode,deposit,26713975,,,,,,,0,TimeoutError:The read operation timed out
+1798282379.303,publicnode,weth,26713975,9,3794,20260,27848,15647.9,2.265,1,
+1798282394.962,publicnode,usdc,26713975,9,3847,22076,29770,3017.3,2.422,1,
+1798282397.993,llamarpc,deposit,26713975,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282398.242,llamarpc,weth,26713975,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282398.498,llamarpc,usdc,26713975,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282398.755,drpc,deposit,26713975,8,3743,5108,12594,137.9,1.460,1,
+1798282398.901,drpc,weth,26713975,9,3794,20260,27848,135.5,2.506,1,
+1798282399.051,drpc,usdc,26713975,9,3847,22076,29770,145.3,2.465,1,
+1798282399.212,1rpc,deposit,26713975,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282399.290,1rpc,weth,26713975,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798282399.367,1rpc,usdc,26713975,,,,,,,0,HTTPError:HTTP Error 410: Gone
+1798282399.517,flashbots,deposit,26713975,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798282399.613,flashbots,weth,26713975,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798282399.691,flashbots,usdc,26713975,,,,,,,0,"RuntimeError:{'code': 4444, 'message': 'distance to target block exceeds maximum proof window"
+1798282399.887,tenderly,deposit,26713975,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282399.928,tenderly,weth,26713975,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282400.000,tenderly,usdc,26713975,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282520.814,publicnode,deposit,26713975,8,3743,5108,12594,7458.3,1.378,1,
+1798282528.280,publicnode,weth,26713975,,,,,,,0,TimeoutError:The read operation timed out
+1798282543.337,publicnode,usdc,26713975,,,,,,,0,TimeoutError:The read operation timed out
+1798282559.398,llamarpc,deposit,26713975,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282559.660,llamarpc,weth,26713975,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282559.911,llamarpc,usdc,26713975,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282560.171,drpc,deposit,26713975,8,3743,5108,12594,131.3,1.434,1,
+1798282560.310,drpc,weth,26713975,9,3794,20260,27848,128.6,2.288,1,
+1798282560.450,drpc,usdc,26713975,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282560.514,1rpc,deposit,26713975,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282560.598,1rpc,weth,26713975,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282560.671,1rpc,usdc,26713975,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282560.740,flashbots,deposit,26713975,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798282560.815,flashbots,weth,26713975,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798282561.004,flashbots,usdc,26713975,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798282561.085,tenderly,deposit,26713975,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282561.123,tenderly,weth,26713975,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282561.161,tenderly,usdc,26713975,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282681.858,publicnode,deposit,26714007,8,3743,5108,12594,5551.7,1.406,1,
+1798282687.418,publicnode,weth,26714007,,,,,,,0,TimeoutError:The read operation timed out
+1798282704.353,publicnode,usdc,26714007,,,,,,,0,TimeoutError:The read operation timed out
+1798282721.975,llamarpc,deposit,26714007,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282722.231,llamarpc,weth,26714007,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282722.486,llamarpc,usdc,26714007,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282722.744,drpc,deposit,26714007,8,3743,5108,12594,132.1,1.451,1,
+1798282722.883,drpc,weth,26714007,9,3794,20260,27848,191.5,2.263,1,
+1798282723.086,drpc,usdc,26714007,9,3847,22076,29770,182.8,2.391,1,
+1798282723.281,1rpc,deposit,26714007,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282723.356,1rpc,weth,26714007,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282723.435,1rpc,usdc,26714007,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282723.510,flashbots,deposit,26714007,8,3743,5108,12594,238.6,1.388,1,
+1798282723.756,flashbots,weth,26714007,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798282723.962,flashbots,usdc,26714007,9,3847,22076,29770,227.5,2.323,1,
+1798282724.202,tenderly,deposit,26714007,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282724.242,tenderly,weth,26714007,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282724.278,tenderly,usdc,26714007,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282845.437,publicnode,deposit,26714007,,,,,,,0,TimeoutError:The read operation timed out
+1798282860.485,publicnode,weth,26714007,,,,,,,0,TimeoutError:The read operation timed out
+1798282875.578,publicnode,usdc,26714007,,,,,,,0,TimeoutError:The read operation timed out
+1798282890.627,llamarpc,deposit,26714007,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282890.911,llamarpc,weth,26714007,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282891.165,llamarpc,usdc,26714007,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798282891.419,drpc,deposit,26714007,8,3743,5108,12594,131.5,1.439,1,
+1798282891.558,drpc,weth,26714007,9,3794,20260,27848,156.2,2.243,1,
+1798282891.726,drpc,usdc,26714007,9,3847,22076,29770,156.4,2.436,1,
+1798282891.895,1rpc,deposit,26714007,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282891.968,1rpc,weth,26714007,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282892.039,1rpc,usdc,26714007,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798282892.123,flashbots,deposit,26714007,,,,,,,0,"RuntimeError:{'code': 4444, 'message': 'distance to target block exceeds maximum proof window"
+1798282892.217,flashbots,weth,26714007,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798282892.301,flashbots,usdc,26714007,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798282892.533,tenderly,deposit,26714007,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282892.576,tenderly,weth,26714007,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798282892.631,tenderly,usdc,26714007,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798283013.558,publicnode,deposit,26714038,8,3743,5108,12594,9267.7,1.496,1,
+1798283022.833,publicnode,weth,26714038,,,,,,,0,TimeoutError:The read operation timed out
+1798283043.185,publicnode,usdc,26714038,9,3847,22076,29770,2205.4,2.460,1,
+1798283045.403,llamarpc,deposit,26714038,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798283045.664,llamarpc,weth,26714038,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798283045.910,llamarpc,usdc,26714038,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798283046.160,drpc,deposit,26714038,8,3743,5108,12594,127.5,1.452,1,
+1798283046.295,drpc,weth,26714038,9,3794,20260,27848,137.6,2.308,1,
+1798283046.444,drpc,usdc,26714038,9,3847,22076,29770,133.5,2.443,1,
+1798283046.590,1rpc,deposit,26714038,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798283046.695,1rpc,weth,26714038,9,3794,20260,27848,1025.4,2.543,1,
+1798283047.734,1rpc,usdc,26714038,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798283047.821,flashbots,deposit,26714038,8,3743,5108,12594,222.1,1.455,1,
+1798283048.051,flashbots,weth,26714038,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798283048.135,flashbots,usdc,26714038,9,3847,22076,29770,237.9,2.474,1,
+1798283048.386,tenderly,deposit,26714038,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798283048.437,tenderly,weth,26714038,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798283048.479,tenderly,usdc,26714038,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798283169.269,publicnode,deposit,26714038,8,3743,5108,12594,6288.9,1.444,1,
+1798283175.566,publicnode,weth,26714038,9,3794,20260,27848,6648.2,2.266,1,
+1798283182.225,publicnode,usdc,26714038,,,,,,,0,TimeoutError:The read operation timed out
+1798283198.239,llamarpc,deposit,26714038,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798283198.497,llamarpc,weth,26714038,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798283198.747,llamarpc,usdc,26714038,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798283198.995,drpc,deposit,26714038,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798283199.059,drpc,weth,26714038,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798283199.183,drpc,usdc,26714038,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798283199.243,1rpc,deposit,26714038,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798283199.317,1rpc,weth,26714038,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798283199.412,1rpc,usdc,26714038,9,3847,22076,29770,2017.9,2.465,1,
+1798283201.442,flashbots,deposit,26714038,8,3743,5108,12594,228.7,1.423,1,
+1798283201.679,flashbots,weth,26714038,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798283201.759,flashbots,usdc,26714038,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798283201.846,tenderly,deposit,26714038,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798283201.931,tenderly,weth,26714038,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798283201.966,tenderly,usdc,26714038,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798283322.705,publicnode,deposit,26714038,8,3743,5108,12594,4762.9,1.415,1,
+1798283327.475,publicnode,weth,26714038,,,,,,,0,TimeoutError:The read operation timed out
+1798283342.528,publicnode,usdc,26714038,,,,,,,0,TimeoutError:The read operation timed out
+1798283357.602,llamarpc,deposit,26714038,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798283357.851,llamarpc,weth,26714038,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798283358.104,llamarpc,usdc,26714038,,,,,,,0,HTTPError:HTTP Error 525: <none>
+1798283358.356,drpc,deposit,26714038,8,3743,5108,12594,120.2,1.385,1,
+1798283358.483,drpc,weth,26714038,9,3794,20260,27848,132.1,2.258,1,
+1798283358.627,drpc,usdc,26714038,9,3847,22076,29770,161.6,2.395,1,
+1798283358.801,1rpc,deposit,26714038,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798283358.876,1rpc,weth,26714038,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798283358.950,1rpc,usdc,26714038,,,,,,,0,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current pla"
+1798283359.021,flashbots,deposit,26714038,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798283359.102,flashbots,weth,26714038,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798283359.316,flashbots,usdc,26714038,,,,,,,0,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof wind"
+1798283359.507,tenderly,deposit,26714038,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798283359.541,tenderly,weth,26714038,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
+1798283359.572,tenderly,usdc,26714038,,,,,,,0,HTTPError:HTTP Error 429: Too Many Requests
