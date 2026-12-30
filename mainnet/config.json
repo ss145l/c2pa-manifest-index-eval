@@ -1,0 +1,8 @@
+{
+ "chain_id": 1,
+ "rpc_send": "https://ethereum-rpc.publicnode.com",
+ "rpc_attacker": "https://eth.drpc.org",
+ "raw_base": "https://raw.githubusercontent.com/ss145l/c2pa-manifest-index-eval/main/mainnet/samples",
+ "tip_gwei": 0.05,
+ "max_fee_gwei": 0.5
+}

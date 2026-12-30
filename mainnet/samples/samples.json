@@ -1,0 +1,66 @@
+[
+ {
+  "name": "sample01",
+  "key": "0x971f389fc0ed47623b1aba95810c106c76f26f0b894a92f53a9d4d526569baad",
+  "manifest_keccak": "0xe54974cfc64537207228cb84843ba905e7b8d40f4491e7fbeebad6408a68f47d",
+  "manifest_bytes": 40435,
+  "strip_offset": 20,
+  "validation": "Trusted"
+ },
+ {
+  "name": "sample02",
+  "key": "0x3bfc7a77a4072dd85bb2cc3724cf2dc9df309024324db74b922480a46f5b4d93",
+  "manifest_keccak": "0x89b3c2144f2a9bdc7181aaa50b407a2f2c0892a5c2f9ca40b26afe3dd9dddfbe",
+  "manifest_bytes": 38973,
+  "strip_offset": 20,
+  "validation": "Trusted"
+ },
+ {
+  "name": "sample03",
+  "key": "0xa66b68cc5835003717ccd7c38dc12b32aa93e84c733558fddcfcb122adca0fc5",
+  "manifest_keccak": "0x809913a73540addd66c659afc3d3794a0e889076b90ddc73f8aec88cc8b384e0",
+  "manifest_bytes": 41228,
+  "strip_offset": 20,
+  "validation": "Trusted"
+ },
+ {
+  "name": "sample04",
+  "key": "0x0fb4c98d99faf24b5a4b5a5ada49d3c024172f69a14b32592a596643c5f4ddb4",
+  "manifest_keccak": "0x40b5843d987cdc844b156938422b0afc868b2560ddfd57cc4019636a49e42560",
+  "manifest_bytes": 37782,
+  "strip_offset": 20,
+  "validation": "Trusted"
+ },
+ {
+  "name": "sample05",
+  "key": "0x6c96036a93f53c95410ac2e53f75b50ae2954f759d6a32c5a334c4aa0f4dbb55",
+  "manifest_keccak": "0xf97f13d223009eb9de8a308a3d04991623ca83e6b506d44284e01f314360064f",
+  "manifest_bytes": 41088,
+  "strip_offset": 20,
+  "validation": "Trusted"
+ },
+ {
+  "name": "sample06",
+  "key": "0x339c471ec61e0e1edd0e18c7f170f09d3c0efece788f731ce7180463cce199e0",
+  "manifest_keccak": "0xee77c45926c0fe4aa1bb147db5d0d17bfaaf2a14f649302581e5ebe146831e8d",
+  "manifest_bytes": 43444,
+  "strip_offset": 20,
+  "validation": "Trusted"
+ },
+ {
+  "name": "sample07",
+  "key": "0x63684cd4ac6b9d12938460662ec9bd7ed93603a5a04f24d95fb6990591297ffe",
+  "manifest_keccak": "0x0955441062a692966d77064e08a8d19608d68cc2b4e37eef0159a2f01564d420",
+  "manifest_bytes": 41727,
+  "strip_offset": 20,
+  "validation": "Trusted"
+ },
+ {
+  "name": "sample08",
+  "key": "0x6bc9943f0b16f7e99457685fbfb01069e01f95706b6a90850d76eb5890856877",
+  "manifest_keccak": "0x5440c646fde45fb94600b6db3b2db14fd09394e39cf72510793ad9ffd232dc9d",
+  "manifest_bytes": 43249,
+  "strip_offset": 20,
+  "validation": "Trusted"
+ }
+]

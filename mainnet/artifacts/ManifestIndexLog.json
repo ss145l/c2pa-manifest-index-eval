@@ -1,0 +1,243 @@
+{
+ "contractName": "ManifestIndexLog",
+ "sourceFile": "src/ManifestIndex.sol",
+ "compiler": "v0.8.28+commit.7893614a",
+ "optimizer": {
+  "enabled": true,
+  "runs": 200
+ },
+ "evmVersion": "cancun",
+ "abi": [
+  {
+   "inputs": [
+    {
+     "internalType": "bytes32",
+     "name": "key",
+     "type": "bytes32"
+    }
+   ],
+   "name": "AlreadyRegistered",
+   "type": "error"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes32",
+     "name": "key",
+     "type": "bytes32"
+    }
+   ],
+   "name": "NotRegistrant",
+   "type": "error"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint64",
+     "name": "current",
+     "type": "uint64"
+    },
+    {
+     "internalType": "uint64",
+     "name": "proposed",
+     "type": "uint64"
+    }
+   ],
+   "name": "StaleVersion",
+   "type": "error"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "bytes32",
+     "name": "key",
+     "type": "bytes32"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint64",
+     "name": "version",
+     "type": "uint64"
+    },
+    {
+     "indexed": false,
+     "internalType": "bytes32",
+     "name": "manifestHash",
+     "type": "bytes32"
+    },
+    {
+     "indexed": false,
+     "internalType": "string",
+     "name": "urls",
+     "type": "string"
+    }
+   ],
+   "name": "Published",
+   "type": "event"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes32",
+     "name": "key",
+     "type": "bytes32"
+    }
+   ],
+   "name": "head",
+   "outputs": [
+    {
+     "internalType": "bytes32",
+     "name": "",
+     "type": "bytes32"
+    },
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    },
+    {
+     "internalType": "uint64",
+     "name": "",
+     "type": "uint64"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "",
+     "type": "bytes32"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes32",
+     "name": "key",
+     "type": "bytes32"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "manifestHash",
+     "type": "bytes32"
+    },
+    {
+     "internalType": "string",
+     "name": "urls",
+     "type": "string"
+    }
+   ],
+   "name": "register",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes32",
+     "name": "key",
+     "type": "bytes32"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "manifestHash",
+     "type": "bytes32"
+    },
+    {
+     "internalType": "string",
+     "name": "urls",
+     "type": "string"
+    },
+    {
+     "internalType": "uint64",
+     "name": "newVersion",
+     "type": "uint64"
+    }
+   ],
+   "name": "update",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  }
+ ],
+ "bytecode": "0x6080604052348015600e575f5ffd5b506104a18061001c5f395ff3fe608060405234801561000f575f5ffd5b506004361061003f575f3560e01c80630e5ceb47146100435780632208700114610058578063f339e3b21461006b575b5f5ffd5b610056610051366004610329565b6100ee565b005b610056610066366004610378565b6101bf565b6100b56100793660046103ea565b5f9081526020819052604090208054600182015460029092015490926001600160a01b03831692600160a01b900467ffffffffffffffff169190565b604080519485526001600160a01b0393909316602085015267ffffffffffffffff91909116838301526060830152519081900360800190f35b5f84815260208190526040902060018101546001600160a01b03161561012f57604051633be57b3960e11b8152600481018690526024015b60405180910390fd5b83815560018101805467ffffffffffffffff60a01b1933166001600160e01b031990911617600160a01b17905560405161016c9084908490610401565b604051908190038120600283015585907f74f066f442a5c99f0cc8abb6d48521bf32f11cb7ec433ea6123c3ad0f1a1a4b4906101b090600190889088908890610438565b60405180910390a25050505050565b5f85815260208190526040902060018101546001600160a01b031633146101fc576040516325c98f4560e01b815260048101879052602401610126565b600181015467ffffffffffffffff600160a01b90910481169083161161025657600181015460405163487344ab60e11b8152600160a01b90910467ffffffffffffffff908116600483015283166024820152604401610126565b84815560018101805467ffffffffffffffff60a01b1916600160a01b67ffffffffffffffff8516021790556040516102919085908590610401565b604051908190038120600283015586907f74f066f442a5c99f0cc8abb6d48521bf32f11cb7ec433ea6123c3ad0f1a1a4b4906102d4908590899089908990610438565b60405180910390a2505050505050565b5f5f83601f8401126102f4575f5ffd5b50813567ffffffffffffffff81111561030b575f5ffd5b602083019150836020828501011115610322575f5ffd5b9250929050565b5f5f5f5f6060858703121561033c575f5ffd5b8435935060208501359250604085013567ffffffffffffffff811115610360575f5ffd5b61036c878288016102e4565b95989497509550505050565b5f5f5f5f5f6080868803121561038c575f5ffd5b8535945060208601359350604086013567ffffffffffffffff8111156103b0575f5ffd5b6103bc888289016102e4565b909450925050606086013567ffffffffffffffff811681146103dc575f5ffd5b809150509295509295909350565b5f602082840312156103fa575f5ffd5b5035919050565b818382375f9101908152919050565b81835281816020850137505f828201602090810191909152601f909101601f19169091010190565b67ffffffffffffffff85168152836020820152606060408201525f610461606083018486610410565b969550505050505056fea26469706673582212205681cafa3a0442152968a0cceba9951467e537db5719ae4fb5aa614a22968f3e64736f6c634300081c0033",
+ "deployedBytecode": "0x608060405234801561000f575f5ffd5b506004361061003f575f3560e01c80630e5ceb47146100435780632208700114610058578063f339e3b21461006b575b5f5ffd5b610056610051366004610329565b6100ee565b005b610056610066366004610378565b6101bf565b6100b56100793660046103ea565b5f9081526020819052604090208054600182015460029092015490926001600160a01b03831692600160a01b900467ffffffffffffffff169190565b604080519485526001600160a01b0393909316602085015267ffffffffffffffff91909116838301526060830152519081900360800190f35b5f84815260208190526040902060018101546001600160a01b03161561012f57604051633be57b3960e11b8152600481018690526024015b60405180910390fd5b83815560018101805467ffffffffffffffff60a01b1933166001600160e01b031990911617600160a01b17905560405161016c9084908490610401565b604051908190038120600283015585907f74f066f442a5c99f0cc8abb6d48521bf32f11cb7ec433ea6123c3ad0f1a1a4b4906101b090600190889088908890610438565b60405180910390a25050505050565b5f85815260208190526040902060018101546001600160a01b031633146101fc576040516325c98f4560e01b815260048101879052602401610126565b600181015467ffffffffffffffff600160a01b90910481169083161161025657600181015460405163487344ab60e11b8152600160a01b90910467ffffffffffffffff908116600483015283166024820152604401610126565b84815560018101805467ffffffffffffffff60a01b1916600160a01b67ffffffffffffffff8516021790556040516102919085908590610401565b604051908190038120600283015586907f74f066f442a5c99f0cc8abb6d48521bf32f11cb7ec433ea6123c3ad0f1a1a4b4906102d4908590899089908990610438565b60405180910390a2505050505050565b5f5f83601f8401126102f4575f5ffd5b50813567ffffffffffffffff81111561030b575f5ffd5b602083019150836020828501011115610322575f5ffd5b9250929050565b5f5f5f5f6060858703121561033c575f5ffd5b8435935060208501359250604085013567ffffffffffffffff811115610360575f5ffd5b61036c878288016102e4565b95989497509550505050565b5f5f5f5f5f6080868803121561038c575f5ffd5b8535945060208601359350604086013567ffffffffffffffff8111156103b0575f5ffd5b6103bc888289016102e4565b909450925050606086013567ffffffffffffffff811681146103dc575f5ffd5b809150509295509295909350565b5f602082840312156103fa575f5ffd5b5035919050565b818382375f9101908152919050565b81835281816020850137505f828201602090810191909152601f909101601f19169091010190565b67ffffffffffffffff85168152836020820152606060408201525f610461606083018486610410565b969550505050505056fea26469706673582212205681cafa3a0442152968a0cceba9951467e537db5719ae4fb5aa614a22968f3e64736f6c634300081c0033",
+ "storageLayout": {
+  "storage": [
+   {
+    "astId": 252,
+    "contract": "src/ManifestIndex.sol:ManifestIndexLog",
+    "label": "_heads",
+    "offset": 0,
+    "slot": "0",
+    "type": "t_mapping(t_bytes32,t_struct(Head)247_storage)"
+   }
+  ],
+  "types": {
+   "t_address": {
+    "encoding": "inplace",
+    "label": "address",
+    "numberOfBytes": "20"
+   },
+   "t_bytes32": {
+    "encoding": "inplace",
+    "label": "bytes32",
+    "numberOfBytes": "32"
+   },
+   "t_mapping(t_bytes32,t_struct(Head)247_storage)": {
+    "encoding": "mapping",
+    "key": "t_bytes32",
+    "label": "mapping(bytes32 => struct ManifestIndexLog.Head)",
+    "numberOfBytes": "32",
+    "value": "t_struct(Head)247_storage"
+   },
+   "t_struct(Head)247_storage": {
+    "encoding": "inplace",
+    "label": "struct ManifestIndexLog.Head",
+    "members": [
+     {
+      "astId": 240,
+      "contract": "src/ManifestIndex.sol:ManifestIndexLog",
+      "label": "manifestHash",
+      "offset": 0,
+      "slot": "0",
+      "type": "t_bytes32"
+     },
+     {
+      "astId": 242,
+      "contract": "src/ManifestIndex.sol:ManifestIndexLog",
+      "label": "registrant",
+      "offset": 0,
+      "slot": "1",
+      "type": "t_address"
+     },
+     {
+      "astId": 244,
+      "contract": "src/ManifestIndex.sol:ManifestIndexLog",
+      "label": "version",
+      "offset": 20,
+      "slot": "1",
+      "type": "t_uint64"
+     },
+     {
+      "astId": 246,
+      "contract": "src/ManifestIndex.sol:ManifestIndexLog",
+      "label": "urlsHash",
+      "offset": 0,
+      "slot": "2",
+      "type": "t_bytes32"
+     }
+    ],
+    "numberOfBytes": "96"
+   },
+   "t_uint64": {
+    "encoding": "inplace",
+    "label": "uint64",
+    "numberOfBytes": "8"
+   }
+  }
+ }
+}
