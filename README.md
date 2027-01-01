@@ -1,6 +1,6 @@
 # C2PAマニフェストの索引：Ethereumと署名付き複製HTTP索引の比較
 
-卒業論文「分散型コンテンツメタデータ管理の有効性の検証 ―分散型台帳が実用上の優位性を持つ条件―」（佐藤 玲愛、2026年度、指導教員 藤村 考）の実装と実験結果です。論文の表と図は、このリポジトリのコードと `results/` のデータから得たものです。
+卒業論文「分散型コンテンツメタデータ管理の有効性の検証」（佐藤 玲愛、2026年度、指導教員 藤村 考）の実装と実験結果です。論文の表と図は、このリポジトリのコードと `results/` のデータから得たものです。
 
 Code and data for a bachelor's thesis comparing a C2PA manifest index on Ethereum with a signed, replicated HTTP index (TUF-style) that has registrant signatures and a local cache.
 
