@@ -1,0 +1,233 @@
+{
+ "1rpc": {
+  "index": {
+   "reads": 11,
+   "ok": 0,
+   "correct": 0,
+   "ms_median": null,
+   "proof_bytes": [],
+   "errors": {
+    "RuntimeError": 11
+   }
+  },
+  "commit": {
+   "reads": 11,
+   "ok": 0,
+   "correct": 0,
+   "ms_median": null,
+   "proof_bytes": [],
+   "errors": {
+    "RuntimeError": 11
+   }
+  },
+  "loghead": {
+   "reads": 11,
+   "ok": 0,
+   "correct": 0,
+   "ms_median": null,
+   "proof_bytes": [],
+   "errors": {
+    "RuntimeError": 11
+   }
+  }
+ },
+ "drpc": {
+  "index": {
+   "reads": 11,
+   "ok": 8,
+   "correct": 8,
+   "ms_median": 144.6,
+   "proof_bytes": [
+    14525,
+    14609,
+    14691,
+    15027,
+    15175,
+    15197
+   ],
+   "errors": {
+    "HTTPError": 3
+   }
+  },
+  "commit": {
+   "reads": 11,
+   "ok": 9,
+   "correct": 9,
+   "ms_median": 71.3,
+   "proof_bytes": [
+    4109,
+    4192,
+    4224
+   ],
+   "errors": {
+    "HTTPError": 2
+   }
+  },
+  "loghead": {
+   "reads": 11,
+   "ok": 0,
+   "correct": 0,
+   "ms_median": null,
+   "proof_bytes": [],
+   "errors": {
+    "HTTPError": 11
+   }
+  }
+ },
+ "flashbots": {
+  "index": {
+   "reads": 11,
+   "ok": 2,
+   "correct": 2,
+   "ms_median": 255.0,
+   "proof_bytes": [
+    15175,
+    15197
+   ],
+   "errors": {
+    "RuntimeError": 9
+   }
+  },
+  "commit": {
+   "reads": 11,
+   "ok": 7,
+   "correct": 7,
+   "ms_median": 100.2,
+   "proof_bytes": [
+    4109,
+    4192,
+    4224
+   ],
+   "errors": {
+    "RuntimeError": 4
+   }
+  },
+  "loghead": {
+   "reads": 11,
+   "ok": 3,
+   "correct": 3,
+   "ms_median": 257.7,
+   "proof_bytes": [
+    5287,
+    5485
+   ],
+   "errors": {
+    "RuntimeError": 8
+   }
+  }
+ },
+ "llamarpc": {
+  "index": {
+   "reads": 11,
+   "ok": 0,
+   "correct": 0,
+   "ms_median": null,
+   "proof_bytes": [],
+   "errors": {
+    "HTTPError": 11
+   }
+  },
+  "commit": {
+   "reads": 11,
+   "ok": 0,
+   "correct": 0,
+   "ms_median": null,
+   "proof_bytes": [],
+   "errors": {
+    "HTTPError": 11
+   }
+  },
+  "loghead": {
+   "reads": 11,
+   "ok": 0,
+   "correct": 0,
+   "ms_median": null,
+   "proof_bytes": [],
+   "errors": {
+    "HTTPError": 11
+   }
+  }
+ },
+ "publicnode": {
+  "index": {
+   "reads": 11,
+   "ok": 6,
+   "correct": 6,
+   "ms_median": 8962.8,
+   "proof_bytes": [
+    14525,
+    14609,
+    15027,
+    15108,
+    15175
+   ],
+   "errors": {
+    "TimeoutError": 5
+   }
+  },
+  "commit": {
+   "reads": 11,
+   "ok": 5,
+   "correct": 5,
+   "ms_median": 2623.1,
+   "proof_bytes": [
+    4109,
+    4192,
+    4224
+   ],
+   "errors": {
+    "TimeoutError": 6
+   }
+  },
+  "loghead": {
+   "reads": 11,
+   "ok": 10,
+   "correct": 10,
+   "ms_median": 2404.3,
+   "proof_bytes": [
+    5287,
+    5372,
+    5421,
+    5434,
+    5485,
+    5517,
+    5551
+   ],
+   "errors": {
+    "TimeoutError": 1
+   }
+  }
+ },
+ "tenderly": {
+  "index": {
+   "reads": 11,
+   "ok": 0,
+   "correct": 0,
+   "ms_median": null,
+   "proof_bytes": [],
+   "errors": {
+    "HTTPError": 11
+   }
+  },
+  "commit": {
+   "reads": 11,
+   "ok": 0,
+   "correct": 0,
+   "ms_median": null,
+   "proof_bytes": [],
+   "errors": {
+    "HTTPError": 11
+   }
+  },
+  "loghead": {
+   "reads": 11,
+   "ok": 0,
+   "correct": 0,
+   "ms_median": null,
+   "proof_bytes": [],
+   "errors": {
+    "HTTPError": 11
+   }
+  }
+ }
+}

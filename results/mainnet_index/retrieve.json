@@ -1,0 +1,94 @@
+{
+ "block": 26745773,
+ "root": "0xba6dac6b3680b8fe500367c69d293840f28d0ab18369021f7417e1a879f9f393",
+ "results": [
+  {
+   "image": "sample01.jpg",
+   "nearest_distance": 0,
+   "index_rpc": "publicnode",
+   "proof_bytes": 14609,
+   "version": 2,
+   "url": "https://raw.githubusercontent.com/ss145l/c2pa-manifest-index-eval/main/mainnet/samples/v2/sample01.c2pa",
+   "validation": "Trusted",
+   "title": "sample01.jpg",
+   "outcome": "recovered"
+  },
+  {
+   "image": "sample02.jpg",
+   "nearest_distance": 0,
+   "index_rpc": "publicnode",
+   "proof_bytes": 15197,
+   "version": 2,
+   "url": "https://raw.githubusercontent.com/ss145l/c2pa-manifest-index-eval/main/mainnet/samples/v2/sample02.c2pa",
+   "validation": "Trusted",
+   "title": "sample02.jpg",
+   "outcome": "recovered"
+  },
+  {
+   "image": "sample03.jpg",
+   "nearest_distance": 0,
+   "index_rpc": "publicnode",
+   "proof_bytes": 15175,
+   "version": 2,
+   "url": "https://raw.githubusercontent.com/ss145l/c2pa-manifest-index-eval/main/mainnet/samples/v2/sample03.c2pa",
+   "validation": "Trusted",
+   "title": "sample03.jpg",
+   "outcome": "recovered"
+  },
+  {
+   "image": "sample04.jpg",
+   "nearest_distance": 0,
+   "index_rpc": "publicnode",
+   "proof_bytes": 15027,
+   "version": 2,
+   "url": "https://raw.githubusercontent.com/ss145l/c2pa-manifest-index-eval/main/mainnet/samples/v2/sample04.c2pa",
+   "validation": "Trusted",
+   "title": "sample04.jpg",
+   "outcome": "recovered"
+  },
+  {
+   "image": "sample05.jpg",
+   "nearest_distance": 0,
+   "index_rpc": "publicnode",
+   "proof_bytes": 15108,
+   "version": 2,
+   "url": "https://raw.githubusercontent.com/ss145l/c2pa-manifest-index-eval/main/mainnet/samples/v2/sample05.c2pa",
+   "validation": "Trusted",
+   "title": "sample05.jpg",
+   "outcome": "recovered"
+  },
+  {
+   "image": "sample06.jpg",
+   "nearest_distance": 0,
+   "index_rpc": "publicnode",
+   "proof_bytes": 14691,
+   "version": 2,
+   "url": "https://raw.githubusercontent.com/ss145l/c2pa-manifest-index-eval/main/mainnet/samples/v2/sample06.c2pa",
+   "validation": "Trusted",
+   "title": "sample06.jpg",
+   "outcome": "recovered"
+  },
+  {
+   "image": "sample07.jpg",
+   "nearest_distance": 0,
+   "index_rpc": "publicnode",
+   "proof_bytes": 14720,
+   "version": 2,
+   "url": "https://raw.githubusercontent.com/ss145l/c2pa-manifest-index-eval/main/mainnet/samples/v2/sample07.c2pa",
+   "validation": "Trusted",
+   "title": "sample07.jpg",
+   "outcome": "recovered"
+  },
+  {
+   "image": "sample08.jpg",
+   "nearest_distance": 0,
+   "index_rpc": "publicnode",
+   "proof_bytes": 14525,
+   "version": 2,
+   "url": "https://raw.githubusercontent.com/ss145l/c2pa-manifest-index-eval/main/mainnet/samples/v2/sample08.c2pa",
+   "validation": "Trusted",
+   "title": "sample08.jpg",
+   "outcome": "recovered"
+  }
+ ]
+}

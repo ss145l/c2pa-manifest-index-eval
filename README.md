@@ -15,6 +15,8 @@ Code and data for a bachelor's thesis comparing a C2PA manifest index on Ethereu
 | 表4.5 索引から検証までを通した横取り | `py/squat_e2e.py` | `results/squat_e2e.csv`、`results/squat_e2e.json` |
 | 表4.6 ガス | `py/gas.py` | `results/gas.csv` |
 | 表4.7 メインネットでの確認 | `py/mainnet_observe.py`、`py/mainnet_summary.py`、`py/fork_check.py` | `results/mainnet_24h/`、`results/mainnet/`、`results/fork_check.*` |
+| 表4.8、表4.9 メインネットに配置した索引（登録・更新、横取り） | `mainnet/kit.py` | `mainnet/run/` |
+| 表4.10、4.5.4項 公開RPCからの読み出しと回収 | `mainnet/observe_index.py`、`mainnet/retrieve.py` | `results/mainnet_index/` |
 | 図5.1 障害の相関と誤回収 | `e2e/run_corr.py` | `results/corr*.csv`、`results/corr_meta.json` |
 | 表5.1 動画ごとの結果 | `e2e/video_ci.py` | `results/video_ci.csv` |
 | 第5章 透かしによる照合 | `e2e/wm_experiment.py` | `results/wm_matching*.csv` |
@@ -36,7 +38,7 @@ Code and data for a bachelor's thesis comparing a C2PA manifest index on Ethereu
 - Python 3.13（3.11以上で動きます）と `pip install -r requirements.txt`
 - Foundry 1.5.1（anvil、forge）。Solidity 0.8.28
 - 通し実験の試料：BSDS500と動画（下の「データの入手」）。リポジトリには含めていません
-- メインネットでの確認：インターネットへの接続（鍵もETHも要りません）
+- メインネットでの読み出しと回収：インターネットへの接続（鍵もETHも要りません）。索引の配置にはETHが要ります（`mainnet/README.md`）
 
 Windowsでは、以下の `python3` を `python` に読み替えてください。
 
@@ -97,7 +99,7 @@ cd .. && python3 tools/make_figs.py figures
 
 ## メインネットでの確認の対象と条件
 
-本研究の索引のコントラクトは、メインネットには配置していません。メインネットでは、既存のコントラクトと公開RPCを読み出しただけで、鍵もETHも使っていません。コントラクトの動作とガスは、メインネットの確定ブロックの状態を写した手元の開発用チェーン（フォーク）で確かめました。
+論文の4.5.1項の読み出しだけの測定では、既存のコントラクトと公開RPCを読み出しただけで、鍵もETHも使っていません。コントラクトの動作とガスは、メインネットの確定ブロックの状態を写した手元の開発用チェーン（フォーク）でも確かめました。本研究の索引をメインネットに配置した実験（4.5.2〜4.5.4項）は、下の「メインネットに配置した索引」にあります。
 
 | 項目 | 値 |
 |:--|:--|
@@ -105,13 +107,19 @@ cd .. && python3 tools/make_figs.py figures
 | 状態証明を取ったコントラクト | ビーコンチェーンへの預け入れ `0x00000000219ab540356cBB839Cbe05303d7705Fa`、WETH `0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2`、USDC `0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48` |
 | 読み出した保存領域 | スロット0〜3と4〜6の2回（1件の読み出しと同じ形） |
 | 公開RPC | PublicNode `https://ethereum-rpc.publicnode.com`、LlamaNodes `https://eth.llamarpc.com`、dRPC `https://eth.drpc.org`、1RPC `https://1rpc.io/eth`、Flashbots `https://rpc.flashbots.net`、Tenderly `https://mainnet.gateway.tenderly.co` |
-| 主な測定（PC、自宅のWi-Fi） | 2026年12月27日22時37分〜28日19時56分（日本時間）。12秒ごとに問い合わせ、10分ごとに状態証明。確定を観測したブロック26,722,010〜26,728,298（6,289ブロック）。`results/mainnet_24h/` |
+| 主な測定（PC、自宅のWi-Fi） | 2026年12月27日22時38分〜28日19時57分（日本時間）。12秒ごとに問い合わせ、10分ごとに状態証明。確定を観測したブロック26,722,010〜26,728,298（6,289ブロック）。`results/mainnet_24h/` |
 | 比較の測定（クラウド上の計算環境） | 2026年12月26日19時11分〜20時11分（日本時間）。4秒ごとに問い合わせ、2分ごとに状態証明。ブロック26,713,847〜26,714,069。`results/mainnet/` |
 | フォーク | 確定ブロック26,713,753から、Flashbotsの公開RPCを通して作った。`results/fork_check.json` |
 
 ## メインネットに配置した索引
 
 `mainnet/` に、本研究の索引のコントラクト3つをメインネットに配置し、実際の C2PA マニフェストを登録・移動し、公開 RPC から読み出して回収する実験の道具と記録を置いています。手順と記録の説明は `mainnet/README.md` にあります。
+
+| コントラクト | アドレス |
+|:--|:--|
+| ManifestIndex | `0x55691316638f7e761539f9293BFc7301b526Af48` |
+| ManifestIndexLog | `0x5Fd2d085daaAD79c7553599e04d60E6844174a26` |
+| ManifestCommit | `0x83442B55Eccc6a6d73d438dbd9243EEac36584D1` |
 
 ## 鍵について
 

@@ -21,6 +21,8 @@ from pathlib import Path
 
 from eth_utils import keccak
 
+GAP = 2.0  # seconds between two reads from the same RPC, to stay under public rate limits
+
 from reader import (ENDPOINTS, agreed_finalized, read_commit, read_index, read_log_head, timed,
                     urls_from_log)
 
@@ -70,6 +72,7 @@ def main(a):
         key = bytes.fromhex(s["key"][2:])
         e = exp.get(s["name"])
         for name, url in eps.items():
+            time.sleep(GAP)
             res, ms, err = timed(read_index, url, dep["ManifestIndex"]["address"], key, block, root)
             ok = res is not None
             corr = ok and e is not None and res[0].version == e["version"] and res[0].urls == (e["url"],) \
@@ -81,6 +84,7 @@ def main(a):
             if e is not None:
                 body = json.loads((entries / f"{s['name']}.v{e['version']}.json").read_text())
                 ckey = bytes.fromhex(body["key"][2:])
+                time.sleep(GAP)
                 res, ms, err = timed(read_commit, url, dep["ManifestCommit"]["address"], ckey, block, root)
                 ok = res is not None
                 corr = ok and res[0] == keccak(body["body"].encode())
@@ -88,6 +92,7 @@ def main(a):
                                 correct=int(bool(corr)), ms=round(ms, 1), proof_bytes=res[1] if ok else "",
                                 version=e["version"] if corr else "", error=err or ""))
             # ManifestIndexLog: verified head, then the URL list from the logs
+            time.sleep(GAP)
             res, ms, err = timed(read_log_head, url, dep["ManifestIndexLog"]["address"], key, block, root)
             urls, ms2, err2 = (None, 0.0, None)
             if res is not None:
@@ -137,4 +142,7 @@ if __name__ == "__main__":
     ap.add_argument("--every", type=float, default=300)
     ap.add_argument("--endpoints", help="JSON file {name: url}, instead of the six public RPCs")
     ap.add_argument("--out", default=str(HERE.parent / "results" / "mainnet_index"))
-    main(ap.parse_args())
+    ap.add_argument("--gap", type=float, default=GAP, help="seconds between reads from one RPC")
+    a = ap.parse_args()
+    GAP = a.gap
+    main(a)

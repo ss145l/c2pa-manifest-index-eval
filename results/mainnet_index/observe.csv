@@ -1,0 +1,199 @@
+round,t,block,endpoint,read,sample,ok,correct,ms,proof_bytes,version,error
+0,1798667424.1259758,26745835,publicnode,index,sample01,0,0,17722.9,,,TimeoutError:The read operation timed out
+0,1798667424.1259758,26745835,publicnode,commit,sample01,1,1,1960.5,4224,2,
+0,1798667424.1259758,26745835,publicnode,loghead,sample01,1,1,7657.1,5434,2,
+0,1798667424.1259758,26745835,llamarpc,index,sample01,0,0,275.9,,,HTTPError:HTTP Error 525: <none>
+0,1798667424.1259758,26745835,llamarpc,commit,sample01,0,0,287.8,,,HTTPError:HTTP Error 525: <none>
+0,1798667424.1259758,26745835,llamarpc,loghead,sample01,0,0,267.9,,,HTTPError:HTTP Error 525: <none>
+0,1798667424.1259758,26745835,drpc,index,sample01,1,1,159.0,14609,2,
+0,1798667424.1259758,26745835,drpc,commit,sample01,1,1,74.7,4224,2,
+0,1798667424.1259758,26745835,drpc,loghead,sample01,0,0,149.6,5434,2,HTTPError:HTTP Error 400: Bad Request
+0,1798667424.1259758,26745835,1rpc,index,sample01,0,0,375.0,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+0,1798667424.1259758,26745835,1rpc,commit,sample01,0,0,154.7,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+0,1798667424.1259758,26745835,1rpc,loghead,sample01,0,0,336.3,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+0,1798667424.1259758,26745835,flashbots,index,sample01,0,0,200.3,,,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof window'}"
+0,1798667424.1259758,26745835,flashbots,commit,sample01,0,0,88.1,,,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof window'}"
+0,1798667424.1259758,26745835,flashbots,loghead,sample01,0,0,100.3,,,"RuntimeError:{'code': 4444, 'message': 'distance to target block exceeds maximum proof window'}"
+0,1798667424.1259758,26745835,tenderly,index,sample01,0,0,40.3,,,HTTPError:HTTP Error 429: Too Many Requests
+0,1798667424.1259758,26745835,tenderly,commit,sample01,0,0,75.7,,,HTTPError:HTTP Error 429: Too Many Requests
+0,1798667424.1259758,26745835,tenderly,loghead,sample01,0,0,40.0,,,HTTPError:HTTP Error 429: Too Many Requests
+1,1798667724.1261566,26745835,publicnode,index,sample02,0,0,15054.7,,,TimeoutError:The read operation timed out
+1,1798667724.1261566,26745835,publicnode,commit,sample02,0,0,15187.6,,,TimeoutError:The read operation timed out
+1,1798667724.1261566,26745835,publicnode,loghead,sample02,1,1,12045.7,5287,2,
+1,1798667724.1261566,26745835,llamarpc,index,sample02,0,0,288.8,,,HTTPError:HTTP Error 525: <none>
+1,1798667724.1261566,26745835,llamarpc,commit,sample02,0,0,274.4,,,HTTPError:HTTP Error 525: <none>
+1,1798667724.1261566,26745835,llamarpc,loghead,sample02,0,0,280.2,,,HTTPError:HTTP Error 525: <none>
+1,1798667724.1261566,26745835,drpc,index,sample02,1,1,147.7,15197,2,
+1,1798667724.1261566,26745835,drpc,commit,sample02,1,1,76.6,4192,2,
+1,1798667724.1261566,26745835,drpc,loghead,sample02,0,0,129.9,5287,2,HTTPError:HTTP Error 400: Bad Request
+1,1798667724.1261566,26745835,1rpc,index,sample02,0,0,173.6,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+1,1798667724.1261566,26745835,1rpc,commit,sample02,0,0,147.9,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+1,1798667724.1261566,26745835,1rpc,loghead,sample02,0,0,183.2,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+1,1798667724.1261566,26745835,flashbots,index,sample02,0,0,197.2,,,"RuntimeError:{'code': 4444, 'message': 'distance to target block exceeds maximum proof window'}"
+1,1798667724.1261566,26745835,flashbots,commit,sample02,1,1,100.2,4192,2,
+1,1798667724.1261566,26745835,flashbots,loghead,sample02,0,0,78.5,,,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof window'}"
+1,1798667724.1261566,26745835,tenderly,index,sample02,0,0,43.4,,,HTTPError:HTTP Error 429: Too Many Requests
+1,1798667724.1261566,26745835,tenderly,commit,sample02,0,0,39.0,,,HTTPError:HTTP Error 429: Too Many Requests
+1,1798667724.1261566,26745835,tenderly,loghead,sample02,0,0,58.5,,,HTTPError:HTTP Error 429: Too Many Requests
+2,1798668024.1263719,26745866,publicnode,index,sample03,1,1,14406.5,15175,2,
+2,1798668024.1263719,26745866,publicnode,commit,sample03,1,1,10468.6,4192,2,
+2,1798668024.1263719,26745866,publicnode,loghead,sample03,0,0,15103.2,,,TimeoutError:The read operation timed out
+2,1798668024.1263719,26745866,llamarpc,index,sample03,0,0,291.1,,,HTTPError:HTTP Error 525: <none>
+2,1798668024.1263719,26745866,llamarpc,commit,sample03,0,0,276.3,,,HTTPError:HTTP Error 525: <none>
+2,1798668024.1263719,26745866,llamarpc,loghead,sample03,0,0,289.3,,,HTTPError:HTTP Error 525: <none>
+2,1798668024.1263719,26745866,drpc,index,sample03,1,1,146.3,15175,2,
+2,1798668024.1263719,26745866,drpc,commit,sample03,1,1,74.5,4192,2,
+2,1798668024.1263719,26745866,drpc,loghead,sample03,0,0,160.0,5485,2,HTTPError:HTTP Error 400: Bad Request
+2,1798668024.1263719,26745866,1rpc,index,sample03,0,0,153.7,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+2,1798668024.1263719,26745866,1rpc,commit,sample03,0,0,111.6,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+2,1798668024.1263719,26745866,1rpc,loghead,sample03,0,0,83.8,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+2,1798668024.1263719,26745866,flashbots,index,sample03,1,1,274.5,15175,2,
+2,1798668024.1263719,26745866,flashbots,commit,sample03,0,0,83.7,,,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof window'}"
+2,1798668024.1263719,26745866,flashbots,loghead,sample03,1,1,227.4,5485,2,
+2,1798668024.1263719,26745866,tenderly,index,sample03,0,0,47.3,,,HTTPError:HTTP Error 429: Too Many Requests
+2,1798668024.1263719,26745866,tenderly,commit,sample03,0,0,39.0,,,HTTPError:HTTP Error 429: Too Many Requests
+2,1798668024.1263719,26745866,tenderly,loghead,sample03,0,0,40.8,,,HTTPError:HTTP Error 429: Too Many Requests
+3,1798668324.126633,26745898,publicnode,index,sample04,1,1,14977.6,15027,2,
+3,1798668324.126633,26745898,publicnode,commit,sample04,1,1,8723.8,4109,2,
+3,1798668324.126633,26745898,publicnode,loghead,sample04,1,1,12354.1,5421,2,
+3,1798668324.126633,26745898,llamarpc,index,sample04,0,0,275.0,,,HTTPError:HTTP Error 525: <none>
+3,1798668324.126633,26745898,llamarpc,commit,sample04,0,0,265.5,,,HTTPError:HTTP Error 525: <none>
+3,1798668324.126633,26745898,llamarpc,loghead,sample04,0,0,288.8,,,HTTPError:HTTP Error 525: <none>
+3,1798668324.126633,26745898,drpc,index,sample04,1,1,162.5,15027,2,
+3,1798668324.126633,26745898,drpc,commit,sample04,1,1,80.2,4109,2,
+3,1798668324.126633,26745898,drpc,loghead,sample04,0,0,59.2,,,HTTPError:HTTP Error 429: Too Many Requests
+3,1798668324.126633,26745898,1rpc,index,sample04,0,0,164.3,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+3,1798668324.126633,26745898,1rpc,commit,sample04,0,0,115.7,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+3,1798668324.126633,26745898,1rpc,loghead,sample04,0,0,162.3,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+3,1798668324.126633,26745898,flashbots,index,sample04,0,0,77.9,,,"RuntimeError:{'code': 4444, 'message': 'distance to target block exceeds maximum proof window'}"
+3,1798668324.126633,26745898,flashbots,commit,sample04,0,0,72.9,,,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof window'}"
+3,1798668324.126633,26745898,flashbots,loghead,sample04,0,0,554.1,,,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof window'}"
+3,1798668324.126633,26745898,tenderly,index,sample04,0,0,54.8,,,HTTPError:HTTP Error 429: Too Many Requests
+3,1798668324.126633,26745898,tenderly,commit,sample04,0,0,48.6,,,HTTPError:HTTP Error 429: Too Many Requests
+3,1798668324.126633,26745898,tenderly,loghead,sample04,0,0,34.8,,,HTTPError:HTTP Error 429: Too Many Requests
+4,1798668624.126828,26745930,publicnode,index,sample05,1,1,3519.0,15108,2,
+4,1798668624.126828,26745930,publicnode,commit,sample05,0,0,15054.2,,,TimeoutError:The read operation timed out
+4,1798668624.126828,26745930,publicnode,loghead,sample05,1,1,1945.1,5517,2,
+4,1798668624.126828,26745930,llamarpc,index,sample05,0,0,276.8,,,HTTPError:HTTP Error 525: <none>
+4,1798668624.126828,26745930,llamarpc,commit,sample05,0,0,310.5,,,HTTPError:HTTP Error 525: <none>
+4,1798668624.126828,26745930,llamarpc,loghead,sample05,0,0,282.8,,,HTTPError:HTTP Error 525: <none>
+4,1798668624.126828,26745930,drpc,index,sample05,0,0,64.9,,,HTTPError:HTTP Error 429: Too Many Requests
+4,1798668624.126828,26745930,drpc,commit,sample05,1,1,70.9,4224,2,
+4,1798668624.126828,26745930,drpc,loghead,sample05,0,0,68.9,,,HTTPError:HTTP Error 429: Too Many Requests
+4,1798668624.126828,26745930,1rpc,index,sample05,0,0,103.1,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+4,1798668624.126828,26745930,1rpc,commit,sample05,0,0,95.3,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+4,1798668624.126828,26745930,1rpc,loghead,sample05,0,0,335.5,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+4,1798668624.126828,26745930,flashbots,index,sample05,0,0,219.7,,,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof window'}"
+4,1798668624.126828,26745930,flashbots,commit,sample05,0,0,90.5,,,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof window'}"
+4,1798668624.126828,26745930,flashbots,loghead,sample05,0,0,76.3,,,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof window'}"
+4,1798668624.126828,26745930,tenderly,index,sample05,0,0,37.9,,,HTTPError:HTTP Error 429: Too Many Requests
+4,1798668624.126828,26745930,tenderly,commit,sample05,0,0,43.2,,,HTTPError:HTTP Error 429: Too Many Requests
+4,1798668624.126828,26745930,tenderly,loghead,sample05,0,0,39.0,,,HTTPError:HTTP Error 429: Too Many Requests
+5,1798668924.1270301,26745962,publicnode,index,sample06,0,0,15050.7,,,TimeoutError:The read operation timed out
+5,1798668924.1270301,26745962,publicnode,commit,sample06,0,0,15194.9,,,TimeoutError:The read operation timed out
+5,1798668924.1270301,26745962,publicnode,loghead,sample06,1,1,10435.2,5372,2,
+5,1798668924.1270301,26745962,llamarpc,index,sample06,0,0,272.5,,,HTTPError:HTTP Error 525: <none>
+5,1798668924.1270301,26745962,llamarpc,commit,sample06,0,0,260.0,,,HTTPError:HTTP Error 525: <none>
+5,1798668924.1270301,26745962,llamarpc,loghead,sample06,0,0,272.6,,,HTTPError:HTTP Error 525: <none>
+5,1798668924.1270301,26745962,drpc,index,sample06,1,1,137.7,14691,2,
+5,1798668924.1270301,26745962,drpc,commit,sample06,1,1,70.7,4224,2,
+5,1798668924.1270301,26745962,drpc,loghead,sample06,0,0,135.3,5372,2,HTTPError:HTTP Error 400: Bad Request
+5,1798668924.1270301,26745962,1rpc,index,sample06,0,0,110.1,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+5,1798668924.1270301,26745962,1rpc,commit,sample06,0,0,100.3,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+5,1798668924.1270301,26745962,1rpc,loghead,sample06,0,0,478.9,5372,2,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+5,1798668924.1270301,26745962,flashbots,index,sample06,0,0,238.1,,,"RuntimeError:{'code': 4444, 'message': 'distance to target block exceeds maximum proof window'}"
+5,1798668924.1270301,26745962,flashbots,commit,sample06,1,1,114.0,4224,2,
+5,1798668924.1270301,26745962,flashbots,loghead,sample06,0,0,78.3,,,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof window'}"
+5,1798668924.1270301,26745962,tenderly,index,sample06,0,0,42.4,,,HTTPError:HTTP Error 429: Too Many Requests
+5,1798668924.1270301,26745962,tenderly,commit,sample06,0,0,36.0,,,HTTPError:HTTP Error 429: Too Many Requests
+5,1798668924.1270301,26745962,tenderly,loghead,sample06,0,0,38.9,,,HTTPError:HTTP Error 429: Too Many Requests
+6,1798669224.1272542,26745962,publicnode,index,sample07,0,0,15050.1,,,TimeoutError:The read operation timed out
+6,1798669224.1272542,26745962,publicnode,commit,sample07,0,0,15173.5,,,TimeoutError:The read operation timed out
+6,1798669224.1272542,26745962,publicnode,loghead,sample07,1,1,1740.3,5485,2,
+6,1798669224.1272542,26745962,llamarpc,index,sample07,0,0,295.1,,,HTTPError:HTTP Error 525: <none>
+6,1798669224.1272542,26745962,llamarpc,commit,sample07,0,0,258.4,,,HTTPError:HTTP Error 525: <none>
+6,1798669224.1272542,26745962,llamarpc,loghead,sample07,0,0,274.9,,,HTTPError:HTTP Error 525: <none>
+6,1798669224.1272542,26745962,drpc,index,sample07,0,0,76.1,,,HTTPError:HTTP Error 429: Too Many Requests
+6,1798669224.1272542,26745962,drpc,commit,sample07,1,1,68.9,4109,2,
+6,1798669224.1272542,26745962,drpc,loghead,sample07,0,0,67.8,,,HTTPError:HTTP Error 429: Too Many Requests
+6,1798669224.1272542,26745962,1rpc,index,sample07,0,0,128.8,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+6,1798669224.1272542,26745962,1rpc,commit,sample07,0,0,94.0,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+6,1798669224.1272542,26745962,1rpc,loghead,sample07,0,0,101.6,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+6,1798669224.1272542,26745962,flashbots,index,sample07,0,0,84.7,,,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof window'}"
+6,1798669224.1272542,26745962,flashbots,commit,sample07,1,1,109.5,4109,2,
+6,1798669224.1272542,26745962,flashbots,loghead,sample07,1,1,303.2,5485,2,
+6,1798669224.1272542,26745962,tenderly,index,sample07,0,0,59.4,,,HTTPError:HTTP Error 429: Too Many Requests
+6,1798669224.1272542,26745962,tenderly,commit,sample07,0,0,82.3,,,HTTPError:HTTP Error 429: Too Many Requests
+6,1798669224.1272542,26745962,tenderly,loghead,sample07,0,0,44.8,,,HTTPError:HTTP Error 429: Too Many Requests
+7,1798669524.1274455,26745994,publicnode,index,sample08,1,1,3015.0,14525,2,
+7,1798669524.1274455,26745994,publicnode,commit,sample08,1,1,1119.6,4192,2,
+7,1798669524.1274455,26745994,publicnode,loghead,sample08,1,1,2074.5,5551,2,
+7,1798669524.1274455,26745994,llamarpc,index,sample08,0,0,281.3,,,HTTPError:HTTP Error 525: <none>
+7,1798669524.1274455,26745994,llamarpc,commit,sample08,0,0,290.8,,,HTTPError:HTTP Error 525: <none>
+7,1798669524.1274455,26745994,llamarpc,loghead,sample08,0,0,259.8,,,HTTPError:HTTP Error 525: <none>
+7,1798669524.1274455,26745994,drpc,index,sample08,1,1,139.9,14525,2,
+7,1798669524.1274455,26745994,drpc,commit,sample08,1,1,71.3,4192,2,
+7,1798669524.1274455,26745994,drpc,loghead,sample08,0,0,130.1,5551,2,HTTPError:HTTP Error 400: Bad Request
+7,1798669524.1274455,26745994,1rpc,index,sample08,0,0,113.7,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+7,1798669524.1274455,26745994,1rpc,commit,sample08,0,0,135.0,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+7,1798669524.1274455,26745994,1rpc,loghead,sample08,0,0,105.2,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+7,1798669524.1274455,26745994,flashbots,index,sample08,0,0,77.5,,,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof window'}"
+7,1798669524.1274455,26745994,flashbots,commit,sample08,1,1,95.5,4192,2,
+7,1798669524.1274455,26745994,flashbots,loghead,sample08,0,0,82.0,,,"RuntimeError:{'code': 4444, 'message': 'distance to target block exceeds maximum proof window'}"
+7,1798669524.1274455,26745994,tenderly,index,sample08,0,0,60.1,,,HTTPError:HTTP Error 429: Too Many Requests
+7,1798669524.1274455,26745994,tenderly,commit,sample08,0,0,41.4,,,HTTPError:HTTP Error 429: Too Many Requests
+7,1798669524.1274455,26745994,tenderly,loghead,sample08,0,0,40.1,,,HTTPError:HTTP Error 429: Too Many Requests
+8,1798669824.1280167,26746026,publicnode,index,sample01,1,1,16698.4,14609,2,
+8,1798669824.1280167,26746026,publicnode,commit,sample01,0,0,15053.9,,,TimeoutError:The read operation timed out
+8,1798669824.1280167,26746026,publicnode,loghead,sample01,1,1,1775.4,5434,2,
+8,1798669824.1280167,26746026,llamarpc,index,sample01,0,0,268.6,,,HTTPError:HTTP Error 525: <none>
+8,1798669824.1280167,26746026,llamarpc,commit,sample01,0,0,270.6,,,HTTPError:HTTP Error 525: <none>
+8,1798669824.1280167,26746026,llamarpc,loghead,sample01,0,0,270.2,,,HTTPError:HTTP Error 525: <none>
+8,1798669824.1280167,26746026,drpc,index,sample01,1,1,142.9,14609,2,
+8,1798669824.1280167,26746026,drpc,commit,sample01,0,0,63.5,,,HTTPError:HTTP Error 429: Too Many Requests
+8,1798669824.1280167,26746026,drpc,loghead,sample01,0,0,67.0,,,HTTPError:HTTP Error 429: Too Many Requests
+8,1798669824.1280167,26746026,1rpc,index,sample01,0,0,81.2,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+8,1798669824.1280167,26746026,1rpc,commit,sample01,0,0,86.7,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+8,1798669824.1280167,26746026,1rpc,loghead,sample01,0,0,90.0,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+8,1798669824.1280167,26746026,flashbots,index,sample01,0,0,76.1,,,"RuntimeError:{'code': 4444, 'message': 'distance to target block exceeds maximum proof window'}"
+8,1798669824.1280167,26746026,flashbots,commit,sample01,1,1,98.9,4224,2,
+8,1798669824.1280167,26746026,flashbots,loghead,sample01,0,0,78.7,,,"RuntimeError:{'code': 4444, 'message': 'distance to target block exceeds maximum proof window'}"
+8,1798669824.1280167,26746026,tenderly,index,sample01,0,0,47.6,,,HTTPError:HTTP Error 429: Too Many Requests
+8,1798669824.1280167,26746026,tenderly,commit,sample01,0,0,77.8,,,HTTPError:HTTP Error 429: Too Many Requests
+8,1798669824.1280167,26746026,tenderly,loghead,sample01,0,0,50.2,,,HTTPError:HTTP Error 429: Too Many Requests
+9,1798670124.1282017,26746058,publicnode,index,sample02,0,0,16493.4,,,TimeoutError:The read operation timed out
+9,1798670124.1282017,26746058,publicnode,commit,sample02,0,0,15184.0,,,TimeoutError:The read operation timed out
+9,1798670124.1282017,26746058,publicnode,loghead,sample02,1,1,1092.4,5287,2,
+9,1798670124.1282017,26746058,llamarpc,index,sample02,0,0,262.0,,,HTTPError:HTTP Error 525: <none>
+9,1798670124.1282017,26746058,llamarpc,commit,sample02,0,0,336.8,,,HTTPError:HTTP Error 525: <none>
+9,1798670124.1282017,26746058,llamarpc,loghead,sample02,0,0,278.3,,,HTTPError:HTTP Error 525: <none>
+9,1798670124.1282017,26746058,drpc,index,sample02,1,1,131.7,15197,2,
+9,1798670124.1282017,26746058,drpc,commit,sample02,1,1,65.3,4192,2,
+9,1798670124.1282017,26746058,drpc,loghead,sample02,0,0,160.9,5287,2,HTTPError:HTTP Error 400: Bad Request
+9,1798670124.1282017,26746058,1rpc,index,sample02,0,0,133.3,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+9,1798670124.1282017,26746058,1rpc,commit,sample02,0,0,149.2,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+9,1798670124.1282017,26746058,1rpc,loghead,sample02,0,0,169.9,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+9,1798670124.1282017,26746058,flashbots,index,sample02,1,1,235.5,15197,2,
+9,1798670124.1282017,26746058,flashbots,commit,sample02,1,1,109.7,4192,2,
+9,1798670124.1282017,26746058,flashbots,loghead,sample02,1,1,257.7,5287,2,
+9,1798670124.1282017,26746058,tenderly,index,sample02,0,0,40.0,,,HTTPError:HTTP Error 429: Too Many Requests
+9,1798670124.1282017,26746058,tenderly,commit,sample02,0,0,39.9,,,HTTPError:HTTP Error 429: Too Many Requests
+9,1798670124.1282017,26746058,tenderly,loghead,sample02,0,0,36.3,,,HTTPError:HTTP Error 429: Too Many Requests
+10,1798670424.128387,26746090,publicnode,index,sample03,1,1,3397.5,15175,2,
+10,1798670424.128387,26746090,publicnode,commit,sample03,1,1,2623.1,4192,2,
+10,1798670424.128387,26746090,publicnode,loghead,sample03,1,1,2734.1,5485,2,
+10,1798670424.128387,26746090,llamarpc,index,sample03,0,0,284.9,,,HTTPError:HTTP Error 525: <none>
+10,1798670424.128387,26746090,llamarpc,commit,sample03,0,0,286.0,,,HTTPError:HTTP Error 525: <none>
+10,1798670424.128387,26746090,llamarpc,loghead,sample03,0,0,266.6,,,HTTPError:HTTP Error 525: <none>
+10,1798670424.128387,26746090,drpc,index,sample03,0,0,138.0,,,HTTPError:HTTP Error 429: Too Many Requests
+10,1798670424.128387,26746090,drpc,commit,sample03,0,0,66.0,,,HTTPError:HTTP Error 429: Too Many Requests
+10,1798670424.128387,26746090,drpc,loghead,sample03,0,0,93.4,,,HTTPError:HTTP Error 429: Too Many Requests
+10,1798670424.128387,26746090,1rpc,index,sample03,0,0,141.6,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+10,1798670424.128387,26746090,1rpc,commit,sample03,0,0,115.4,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+10,1798670424.128387,26746090,1rpc,loghead,sample03,0,0,75.3,,,"RuntimeError:{'code': -32001, 'message': ""You've reached the usage limit for your current plan. To continue with higher limits and un"
+10,1798670424.128387,26746090,flashbots,index,sample03,0,0,88.1,,,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof window'}"
+10,1798670424.128387,26746090,flashbots,commit,sample03,1,1,98.6,4192,2,
+10,1798670424.128387,26746090,flashbots,loghead,sample03,0,0,97.2,,,"RuntimeError:{'code': -32602, 'message': 'distance to target block exceeds maximum proof window'}"
+10,1798670424.128387,26746090,tenderly,index,sample03,0,0,50.2,,,HTTPError:HTTP Error 429: Too Many Requests
+10,1798670424.128387,26746090,tenderly,commit,sample03,0,0,35.8,,,HTTPError:HTTP Error 429: Too Many Requests
+10,1798670424.128387,26746090,tenderly,loghead,sample03,0,0,112.7,,,HTTPError:HTTP Error 429: Too Many Requests

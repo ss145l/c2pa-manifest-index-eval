@@ -80,6 +80,28 @@
 
 ```bash
 pip install -r ../requirements.txt
-python3 observe_index.py --run run --duration 7200 --every 300 --out ../results/mainnet_index
 python3 retrieve.py --all --deployments run/deployments.json
+python3 observe_index.py --run run --duration 3600 --every 300 --gap 2 --out ../results/mainnet_index
 ```
+
+読み出しでは、二つ以上の RPC が確定済みと報告した最も新しいブロックを選び、その状態ルートを二つ以上の RPC が同じ値で返したときだけ、状態証明をその状態ルートに対して確かめます。公開 RPC は短い間に多く問い合わせると断るため、`--gap` で問い合わせの間を空けます。
+
+## 2026年12月31日の実行の記録
+
+| 項目 | 値 |
+|:--|:--|
+| ManifestIndex | `0x55691316638f7e761539f9293BFc7301b526Af48`（ブロック26,744,690） |
+| ManifestIndexLog | `0x5Fd2d085daaAD79c7553599e04d60E6844174a26`（ブロック26,744,691） |
+| ManifestCommit | `0x83442B55Eccc6a6d73d438dbd9243EEac36584D1`（ブロック26,744,692） |
+| 登録者（被害者）の口座 | `0x8A38Ff9773AD37B9b0d6aCCd29c7A6B8a47Dc732` |
+| 攻撃者の口座 | `0xc0d403a05B6866e763F09063aF0421b4603199dF` |
+| 期間 | 2026年12月31日2時45分〜6時8分（日本時間）、ブロック26,744,690〜26,745,694 |
+| 実行した環境 | 筆者のPC（Surface Laptop Go 2、Windows）、自宅のWi-Fi。PCの時計は実行の前にインターネットの時刻に合わせた |
+| 取引 | 91件（配置3、登録24、更新24、送金2、先回りの試行38）。手数料の合計0.003185 ETH |
+| 読み出しと回収 | 同じ日の6時39分〜7時41分に、クラウド上の計算環境から実行（回収は確定ブロック26,745,773、読み出しは26,745,835〜26,746,090）。`results/mainnet_index/` |
+
+Etherscan では、例えば `https://etherscan.io/address/0x55691316638f7e761539f9293BFc7301b526Af48` で確かめられます。全ての取引のハッシュは `run/txs.jsonl` にあります。
+
+`kit.py` の手数料の上限の確かめ方は、実行の途中で直しました。直す前は「基本手数料＋優先手数料」を上限と比べていたため、攻撃者の取引（優先手数料0.5 gwei）の前で止まりました。直した後は、基本手数料を上限と比べ、最大手数料を「基本手数料×2＋優先手数料」とします。直す前の版は取引を送る前に止まっただけで、記録には影響しません。直した後の版では、攻撃者の口座の残高が足りないときに 0.001 ETH を足す送金（`top up attacker`）も加えました。
+
+`results/mainnet_index/trial1/` は、読み出しの測定の最初の試行です。一つの RPC が遅れた確定ブロックを返し、それを選んだために他の RPC が状態証明を出せなかったため、2回で止め、ブロックの選び方を上のように直してから測り直しました。

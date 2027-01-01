@@ -46,8 +46,9 @@ def rpc(url: str, method: str, params, timeout=TIMEOUT):
 
 
 def agreed_finalized(endpoints: dict) -> tuple[int, bytes, dict]:
-    """The lowest finalized block that the answering RPCs report, and its state root, which at
-    least two RPCs must report alike. Returns (number, state_root, {name: root or error})."""
+    """The highest block that at least two answering RPCs report as finalized (the second-highest
+    report, so that one lagging RPC does not pull the block back), and its state root, which at
+    least two RPCs must report alike. Returns (number, state_root, {name: root or None})."""
     heads = {}
     for n, u in endpoints.items():
         try:
@@ -57,7 +58,7 @@ def agreed_finalized(endpoints: dict) -> tuple[int, bytes, dict]:
     nums = [h for h in heads.values() if h is not None]
     if len(nums) < 2:
         raise RuntimeError("fewer than two RPCs answered")
-    num = min(nums)
+    num = sorted(nums, reverse=True)[1]
     roots = {}
     for n, u in endpoints.items():
         if heads[n] is None:
